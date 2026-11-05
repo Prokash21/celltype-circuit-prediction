@@ -1,54 +1,37 @@
 # celltype-circuit-prediction
 
-Can knowing a neuron's **cell type** help predict its **activity** in a circuit?
+**Genetic information improves forecasting of neuronal activity**
 
-This project uses public mouse brain data to test that question step by step:
-start with simple forecasting baselines on calcium imaging, then add cell-type
-information and see whether predictions improve.
+> 📝 Manuscript under preparation.
 
-## Target
+Most models of neural activity treat every neuron the same way. This project tests
+whether adding a neuron's cell type helps forecast its activity in mouse visual cortex,
+and compares a genetic label (genotype) with a type learned from activity (phenotype).
 
-- Forecast near-future neural activity (dF/F) from past activity.
-- Compare cell types, e.g. Sst (inhibitory) vs Cux2 (excitatory, upper layers) in visual cortex (VISp).
-- Later: link cell types across datasets (Allen recordings ↔ single-cell atlases such as HypoMap).
-
-## Connection to the BRAIN Initiative
-
-The NIH [BRAIN Initiative](https://braininitiative.nih.gov/) aims to catalogue the
-brain's cell types and understand how they work together in circuits. This project
-uses openly shared data from that effort's ecosystem and asks a small, concrete
-version of the same question: does cell type tell us something about circuit activity?
+<p align="center"><img alt="Graphical abstract" src="plots/graphical_abstract.png" width="100%"></p>
 
 ## Data
 
-| Dataset | What it is | Used for |
-| --- | --- | --- |
-| [Allen Brain Observatory – Visual Coding 2P](https://observatory.brain-map.org/visualcoding) | Two-photon calcium imaging, Cre-line labeled neurons | Activity forecasting |
-| [Allen Visual Coding – Neuropixels](https://portal.brain-map.org/explore/circuits/visual-coding-neuropixels) | Spikes with optotagging | Cell-type identity checks |
-| [HypoMap](https://cellxgene.cziscience.com/collections/d86517f0-fa7e-4266-b82e-a521350d6d36) (mouse, human) | Hypothalamus snRNA-seq atlas | Cell-type reference |
+| Dataset | What it is |
+| --- | --- |
+| [Allen Brain Observatory – Visual Coding 2P](https://observatory.brain-map.org/visualcoding) | Two-photon calcium imaging with one Cre line per recording |
+| [Allen Visual Coding – Neuropixels](https://portal.brain-map.org/explore/circuits/visual-coding-neuropixels) | Spike recordings with optotagged cell types |
+| [Bugeon et al. 2022](https://doi.org/10.1038/s41586-022-04915-7) | Several transcriptomic types recorded together |
 
-Raw data goes to `data/` (not tracked by git).
-
-## Progress
-
-| Step | What | Result |
-| --- | --- | --- |
-| 1 | Load one 2P session (Sst, VISp) and plot dF/F | [step1_result.md](results/step1_result.md) |
-| 2 | Copy-last and mean forecasting baselines (Sst, Cux2) | [step2_result.md](results/step2_result.md) |
-| 3 | Ridge forecasting, per neuron and population (Sst, Cux2) | [step3_result.md](results/step3_result.md) |
+Raw data goes in `data/` and is not tracked by git.
 
 ## Repo layout
 
 ```text
-notebooks/   step-by-step notebooks
-scripts/     download, summary and analysis scripts
-results/     short result notes and summary tables
+scripts/     analysis and plotting scripts
+results/     short notes and tables
 plots/       figures
+notebooks/   exploration notebooks
 ```
 
 ## Setup
 
 ```bash
-uv venv .venv --python 3.10
-uv pip install --python .venv/bin/python allensdk matplotlib ipykernel "setuptools<81" "statsmodels<0.14.5"
+uv venv .venv --python 3.11
+uv pip install --python .venv/bin/python allensdk torch scikit-learn matplotlib oasis-deconv "setuptools<70" "statsmodels<0.14.5"
 ```

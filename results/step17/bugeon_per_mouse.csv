@@ -1,0 +1,77 @@
+mouse,family,comparison,sampling,gain
+SB025,ridge,true label vs none,old,0.006894
+SB025,ridge,true label vs none,new,-7.8276e-05
+SB025,ridge,shuffled label vs none,old,1.7254e-06
+SB025,ridge,shuffled label vs none,new,-3.6323e-05
+SB025,ridge,true label vs shuffled label,old,0.0068923
+SB025,ridge,true label vs shuffled label,new,-4.1952e-05
+SB025,ridge,activity clusters vs none,old,0.019703
+SB025,ridge,activity clusters vs none,new,0.012731
+SB025,ridge,shuffled clusters vs none,old,0.00687
+SB025,ridge,shuffled clusters vs none,new,-0.00010225
+SB025,ridge,activity clusters vs shuffled clusters,old,0.012833
+SB025,ridge,activity clusters vs shuffled clusters,new,0.012833
+SB025,ridge,activity clusters vs true label,old,0.012809
+SB025,ridge,activity clusters vs true label,new,0.012809
+SB025,MLP,true label vs none,old,0.0027018
+SB025,MLP,shuffled label vs none,old,-0.00031276
+SB025,MLP,true label vs shuffled label,old,0.0030145
+SB025,MLP,activity features vs none,old,0.024252
+SB025,MLP,activity features vs true label,old,0.02155
+SB026,ridge,true label vs none,old,0.0024931
+SB026,ridge,true label vs none,new,0.0011585
+SB026,ridge,shuffled label vs none,old,-0.00011382
+SB026,ridge,shuffled label vs none,new,-4.2953e-05
+SB026,ridge,true label vs shuffled label,old,0.0026069
+SB026,ridge,true label vs shuffled label,new,0.0012015
+SB026,ridge,activity clusters vs none,old,0.011359
+SB026,ridge,activity clusters vs none,new,0.010024
+SB026,ridge,shuffled clusters vs none,old,0.0012615
+SB026,ridge,shuffled clusters vs none,new,-7.3105e-05
+SB026,ridge,activity clusters vs shuffled clusters,old,0.010097
+SB026,ridge,activity clusters vs shuffled clusters,new,0.010097
+SB026,ridge,activity clusters vs true label,old,0.0088657
+SB026,ridge,activity clusters vs true label,new,0.0088657
+SB026,MLP,true label vs none,old,0.0015917
+SB026,MLP,shuffled label vs none,old,-0.00022837
+SB026,MLP,true label vs shuffled label,old,0.0018201
+SB026,MLP,activity features vs none,old,0.013812
+SB026,MLP,activity features vs true label,old,0.012221
+SB028,ridge,true label vs none,old,-0.001247
+SB028,ridge,true label vs none,new,0.00047556
+SB028,ridge,shuffled label vs none,old,-0.00019276
+SB028,ridge,shuffled label vs none,new,7.9618e-06
+SB028,ridge,true label vs shuffled label,old,-0.0010543
+SB028,ridge,true label vs shuffled label,new,0.0004676
+SB028,ridge,activity clusters vs none,old,0.0114
+SB028,ridge,activity clusters vs none,new,0.013122
+SB028,ridge,shuffled clusters vs none,old,-0.0019419
+SB028,ridge,shuffled clusters vs none,new,-0.00021925
+SB028,ridge,activity clusters vs shuffled clusters,old,0.013342
+SB028,ridge,activity clusters vs shuffled clusters,new,0.013342
+SB028,ridge,activity clusters vs true label,old,0.012647
+SB028,ridge,activity clusters vs true label,new,0.012647
+SB028,MLP,true label vs none,old,0.0019733
+SB028,MLP,shuffled label vs none,old,0.00056979
+SB028,MLP,true label vs shuffled label,old,0.0014035
+SB028,MLP,activity features vs none,old,0.017195
+SB028,MLP,activity features vs true label,old,0.015222
+SB030,ridge,true label vs none,old,-0.0050197
+SB030,ridge,true label vs none,new,-0.00032048
+SB030,ridge,shuffled label vs none,old,-0.00013637
+SB030,ridge,shuffled label vs none,new,-0.00013625
+SB030,ridge,true label vs shuffled label,old,-0.0048833
+SB030,ridge,true label vs shuffled label,new,-0.00018424
+SB030,ridge,activity clusters vs none,old,0.0074155
+SB030,ridge,activity clusters vs none,new,0.012115
+SB030,ridge,shuffled clusters vs none,old,-0.0047818
+SB030,ridge,shuffled clusters vs none,new,-8.2592e-05
+SB030,ridge,activity clusters vs shuffled clusters,old,0.012197
+SB030,ridge,activity clusters vs shuffled clusters,new,0.012197
+SB030,ridge,activity clusters vs true label,old,0.012435
+SB030,ridge,activity clusters vs true label,new,0.012435
+SB030,MLP,true label vs none,old,-0.00039269
+SB030,MLP,shuffled label vs none,old,0.00017364
+SB030,MLP,true label vs shuffled label,old,-0.00056632
+SB030,MLP,activity features vs none,old,0.0090058
+SB030,MLP,activity features vs true label,old,0.0093985

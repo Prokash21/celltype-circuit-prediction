@@ -89,6 +89,7 @@ BALANCED_EXTRA = ["contsh"]    # balanced fits added here (no step 13 counterpar
 TOL_UNIT = 1e-6                # task 1 / reproduction: max abs. difference in a unit score
 TOL_REL = 1e-5                 # and max relative difference in a neuron's SSE
 DSN = None
+RIDGE_ONLY = sys.argv[3:4] == ["ridge"]   # `both analyse ridge`: task 2 tables before the MLP fits
 
 
 def configure(ds):
@@ -567,8 +568,11 @@ def dataset_table(ds):
     r = ridge_table()
     ns = ns.merge(r.drop(columns=["fold", "k_sel"]), on=["session", "neuron"], how="left", suffixes=("", "_new"),
                   validate="1:1")
-    sd = pd.read_csv(wd() / "mlp_sse.csv").astype({"session": str})
-    fits = pd.read_csv(wd() / "mlp_fits.csv")
+    if RIDGE_ONLY or not (wd() / "mlp_fits.csv").exists():   # ridge only (task 2, before the MLP fits)
+        sd, fits = pd.DataFrame(columns=["sampling", "kind"]), pd.DataFrame()
+    else:
+        sd = pd.read_csv(wd() / "mlp_sse.csv").astype({"session": str})
+        fits = pd.read_csv(wd() / "mlp_fits.csv")
     for (smp, kind), g in sd.groupby(["sampling", "kind"]):
         n = N_SEEDS[kind]
         cnt = g.groupby(["session", "neuron"]).size()
@@ -600,7 +604,7 @@ def gain_rows(U, ds, level, typ="all"):
     for fam, a, b, what in COMPARISONS:
         for smp, j in [("balanced (old)", 0), ("uniform (new)", 1)]:
             ca, cb = VARIANTS[fam][a][j], VARIANTS[fam][b][j]
-            if ca is None or cb is None:
+            if ca is None or cb is None or ca not in U or cb not in U:
                 continue
             w = s12.wil(U[ca], U[cb])
             rows.append(dict(dataset=ds, unit=level, type=typ, family=fam, a=a, b=b, what=what, sampling=smp,
@@ -610,7 +614,7 @@ def gain_rows(U, ds, level, typ="all"):
         # did the gain change? paired over units: (new gain) - (old gain)
         oa, ob = VARIANTS[fam][a][0], VARIANTS[fam][b][0]
         na, nb = VARIANTS[fam][a][1], VARIANTS[fam][b][1]
-        if None not in (oa, ob, na, nb):
+        if None not in (oa, ob, na, nb) and all(c in U for c in (oa, ob, na, nb)):
             gn, go = U[na] - U[nb], U[oa] - U[ob]
             w = s12.wil(gn, go)
             rows.append(dict(dataset=ds, unit=level, type=typ, family=fam, a=a, b=b, what=what,
@@ -624,8 +628,8 @@ def analyse():
     OUT.mkdir(parents=True, exist_ok=True)
     tabs, fits, units, gains, per_unit = [], [], [], [], []
     for ds in ["bugeon", "allen"]:
-        if not (WORK / ds / "mlp_fits.csv").exists():
-            print(f"{ds}: no MLP fits, skipped")
+        if not (WORK / ds / "ridge_sse_fold0.csv").exists():
+            print(f"{ds}: no ridge fits, skipped")
             continue
         ns, f = dataset_table(ds)
         tabs.append(ns)
@@ -647,7 +651,14 @@ def analyse():
     g = pd.DataFrame(gains)
     g.to_csv(OUT / "gains.csv", index=False, float_format="%.5g")
     fits = pd.concat(fits, ignore_index=True)
-    fits.to_csv(OUT / "mlp_fits.csv", index=False, float_format="%.6g")
+    if len(fits):
+        fits.to_csv(OUT / "mlp_fits.csv", index=False, float_format="%.6g")
+    # val score per k (k choice, recomputed) of both datasets
+    vk = []
+    for ds in ["bugeon", "allen"]:
+        configure(ds)
+        vk += [pd.read_csv(wd() / f"val_k_fold{k}.csv").assign(dataset=ds) for k in range(n_folds())]
+    pd.concat(vk).to_csv(OUT / "val_k.csv", index=False, float_format="%.7g")
     # side-by-side summary (all types; Allen mice, Bugeon sessions and mice)
     side = []
     for (ds, unit, fam, a, b, what), d in g[g.type == "all"].groupby(["dataset", "unit", "family", "a", "b", "what"],
@@ -683,7 +694,7 @@ def analyse():
         for fam, a, b, what in COMPARISONS:
             for smp, j in [("old", 0), ("new", 1)]:
                 ca, cb = VARIANTS[fam][a][j], VARIANTS[fam][b][j]
-                if ca and cb:
+                if ca and cb and ca in u and cb in u:
                     pm.append(dict(mouse=u.unit, family=fam, comparison=f"{a} vs {b}", sampling=smp,
                                    gain=u[ca] - u[cb]))
     pd.DataFrame(pm).to_csv(OUT / "bugeon_per_mouse.csv", index=False, float_format="%.5g")

@@ -1,0 +1,339 @@
+dataset,unit,type,family,a,b,what,sampling,col_a,col_b,score_a,score_b,gain,gain_sem,units_up,n_units,median_gain,p
+bugeon,session,all,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.49737,0.49597,0.0013986,0.0012036,9,17,0.00011218,0.26332
+bugeon,session,all,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.49737,0.49731,5.5449e-05,0.00046733,10,17,6.3672e-05,0.88997
+bugeon,session,all,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,-0.0013431,0.0013685,9,17,0.0008345,0.81758
+bugeon,session,all,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.49585,0.49597,-0.00012128,3.2045e-05,3,17,-0.00012664,0.00050354
+bugeon,session,all,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.49727,0.49731,-3.914e-05,1.333e-05,4,17,-1.7025e-05,0.0079041
+bugeon,session,all,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,8.2137e-05,3.5678e-05,11,17,6.563e-05,0.044769
+bugeon,session,all,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.49737,0.49585,0.0015198,0.0011817,9,17,0.00027326,0.20689
+bugeon,session,all,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.49737,0.49727,9.4589e-05,0.0004699,9,17,7.6896e-05,0.78191
+bugeon,session,all,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,-0.0014253,0.0013513,9,17,0.00064836,0.6777
+bugeon,session,all,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.50925,0.49597,0.013285,0.0013321,17,17,0.012375,1.5259e-05
+bugeon,session,all,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.50925,0.49731,0.011942,0.00086804,17,17,0.010593,1.5259e-05
+bugeon,session,all,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,-0.0013431,0.0013685,9,17,0.0008345,0.81758
+bugeon,session,all,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.49718,0.49597,0.0012119,0.0013686,8,17,-0.0010535,0.88997
+bugeon,session,all,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.49718,0.49731,-0.00013122,1.8634e-05,0,17,-0.00010597,1.5259e-05
+bugeon,session,all,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,-0.0013431,0.0013685,9,17,0.0008345,0.81758
+bugeon,session,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.50925,0.49718,0.012073,0.00087068,17,17,0.010704,1.5259e-05
+bugeon,session,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.50925,0.49718,0.012073,0.00087068,17,17,0.010704,1.5259e-05
+bugeon,session,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,17,0,
+bugeon,session,all,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.50925,0.49737,0.011886,0.00070648,17,17,0.011496,1.5259e-05
+bugeon,session,all,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.50925,0.49737,0.011886,0.00070648,17,17,0.011496,1.5259e-05
+bugeon,session,all,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,17,0,
+bugeon,session,all,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.51032,0.50854,0.0017741,0.00029878,14,17,0.0017747,0.00021362
+bugeon,session,all,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.50857,0.50854,2.9288e-05,0.00013218,10,17,6.9226e-05,0.74666
+bugeon,session,all,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.51032,0.50857,0.0017448,0.00038245,14,17,0.0015305,0.00021362
+bugeon,session,all,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.52597,0.50854,0.017425,0.0016253,17,17,0.01632,1.5259e-05
+bugeon,session,all,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.52597,0.51032,0.015651,0.0013771,17,17,0.014507,1.5259e-05
+bugeon,session,EC,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.49497,0.49295,0.0020172,0.0017099,8,17,-0.00072931,0.48738
+bugeon,session,EC,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.49497,0.49523,-0.00026119,0.00035561,7,17,-0.00052632,0.54767
+bugeon,session,EC,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,-0.0022784,0.0013591,9,17,0.00020299,0.2435
+bugeon,session,EC,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.49283,0.49295,-0.00011458,2.9099e-05,1,17,-0.00011112,0.00021362
+bugeon,session,EC,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.49519,0.49523,-3.9725e-05,1.3186e-05,3,17,-2.5324e-05,0.0025787
+bugeon,session,EC,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,7.4857e-05,3.2855e-05,10,17,3.9356e-05,0.050537
+bugeon,session,EC,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.49497,0.49283,0.0021318,0.0016903,8,17,-0.00059072,0.40376
+bugeon,session,EC,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.49497,0.49519,-0.00022147,0.00035081,7,17,-0.0005495,0.64413
+bugeon,session,EC,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,-0.0023533,0.0013441,9,17,4.1218e-05,0.2435
+bugeon,session,EC,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.50764,0.49295,0.014694,0.0017332,17,17,0.014116,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.50764,0.49523,0.012416,0.0010993,17,17,0.011738,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,-0.0022784,0.0013591,9,17,0.00020299,0.2435
+bugeon,session,EC,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.49509,0.49295,0.0021417,0.0013599,8,17,-0.00040348,0.2435
+bugeon,session,EC,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.49509,0.49523,-0.00013675,1.6752e-05,0,17,-0.00011717,1.5259e-05
+bugeon,session,EC,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,-0.0022784,0.0013591,9,17,0.00020299,0.2435
+bugeon,session,EC,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.50764,0.49509,0.012553,0.0010972,17,17,0.011939,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.50764,0.49509,0.012553,0.0010972,17,17,0.011939,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,17,0,
+bugeon,session,EC,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.50764,0.49497,0.012677,0.001185,17,17,0.011971,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.50764,0.49497,0.012677,0.001185,17,17,0.011971,1.5259e-05
+bugeon,session,EC,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,17,0,
+bugeon,session,EC,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.50827,0.50641,0.0018538,0.00031632,16,17,0.0018029,7.6294e-05
+bugeon,session,EC,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.5064,0.50641,-9.176e-06,0.00014648,10,17,7.202e-05,0.85364
+bugeon,session,EC,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.50827,0.5064,0.0018629,0.00041372,15,17,0.0014489,0.00038147
+bugeon,session,EC,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.52424,0.50641,0.017825,0.0015115,17,17,0.01636,1.5259e-05
+bugeon,session,EC,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.52424,0.50827,0.015971,0.0013343,17,17,0.014521,1.5259e-05
+bugeon,session,Lamp5,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.49965,0.49729,0.0023602,0.00060388,16,17,0.0014265,0.00021362
+bugeon,session,Lamp5,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.49965,0.4954,0.0042529,0.0021692,13,17,0.005275,0.14543
+bugeon,session,Lamp5,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.0018927,0.0017903,13,17,0.0040577,0.40376
+bugeon,session,Lamp5,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.49702,0.49729,-0.00027178,7.3929e-05,3,17,-0.00022287,0.0020905
+bugeon,session,Lamp5,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.49534,0.4954,-5.6573e-05,3.7062e-05,7,17,-2.0741e-05,0.28416
+bugeon,session,Lamp5,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.00021521,7.5815e-05,13,17,0.0002341,0.017426
+bugeon,session,Lamp5,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.49965,0.49702,0.002632,0.00063573,16,17,0.0016494,4.5776e-05
+bugeon,session,Lamp5,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.49965,0.49534,0.0043094,0.0021736,13,17,0.0055026,0.14543
+bugeon,session,Lamp5,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0016775,0.0017761,13,17,0.0036207,0.40376
+bugeon,session,Lamp5,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.50641,0.49729,0.0091205,0.0018601,17,17,0.0068763,1.5259e-05
+bugeon,session,Lamp5,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.50641,0.4954,0.011013,0.0017005,17,17,0.0093766,1.5259e-05
+bugeon,session,Lamp5,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.0018927,0.0017903,13,17,0.0040577,0.40376
+bugeon,session,Lamp5,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.4952,0.49729,-0.0020936,0.0018073,4,17,-0.0041702,0.35287
+bugeon,session,Lamp5,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.4952,0.4954,-0.00020096,8.1242e-05,6,17,-0.00020167,0.012863
+bugeon,session,Lamp5,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.0018927,0.0017903,13,17,0.0040577,0.40376
+bugeon,session,Lamp5,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.50641,0.4952,0.011214,0.0017313,17,17,0.0098563,1.5259e-05
+bugeon,session,Lamp5,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.50641,0.4952,0.011214,0.0017313,17,17,0.0098563,1.5259e-05
+bugeon,session,Lamp5,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,17,0,
+bugeon,session,Lamp5,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.50641,0.49965,0.0067603,0.0018273,13,17,0.0037571,0.0013428
+bugeon,session,Lamp5,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.50641,0.49965,0.0067603,0.0018273,13,17,0.0037571,0.0013428
+bugeon,session,Lamp5,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,17,0,
+bugeon,session,Lamp5,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.50995,0.50814,0.0018113,0.00039617,15,17,0.0019332,0.00050354
+bugeon,session,Lamp5,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.50837,0.50814,0.00023144,0.00011582,14,17,0.00041658,0.071411
+bugeon,session,Lamp5,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.50995,0.50837,0.0015799,0.0004146,14,17,0.0013411,0.0025787
+bugeon,session,Lamp5,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.52221,0.50814,0.014067,0.0024799,17,17,0.0087691,1.5259e-05
+bugeon,session,Lamp5,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.52221,0.50995,0.012256,0.0022534,17,17,0.0081931,1.5259e-05
+bugeon,session,Pvalb,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.53848,0.53364,0.0048358,0.0018932,11,16,0.0069702,0.021393
+bugeon,session,Pvalb,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.53848,0.52945,0.0090329,0.003472,13,16,0.013757,0.033539
+bugeon,session,Pvalb,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.0041971,0.0019296,13,16,0.0058558,0.11667
+bugeon,session,Pvalb,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.5336,0.53364,-4.3559e-05,8.0586e-05,5,16,-9.2897e-05,0.46375
+bugeon,session,Pvalb,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.5294,0.52945,-4.6183e-05,3.4033e-05,4,16,-2.7587e-05,0.14386
+bugeon,session,Pvalb,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,-2.6239e-06,8.6453e-05,8,16,2.9181e-05,0.89993
+bugeon,session,Pvalb,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.53848,0.5336,0.0048794,0.0019351,11,16,0.0070309,0.021393
+bugeon,session,Pvalb,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.53848,0.5294,0.0090791,0.0034606,13,16,0.013847,0.033539
+bugeon,session,Pvalb,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0041997,0.0018673,13,16,0.0056691,0.10458
+bugeon,session,Pvalb,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.54325,0.53364,0.0096001,0.0014759,16,16,0.010489,3.0518e-05
+bugeon,session,Pvalb,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.54325,0.52945,0.013797,0.0021465,16,16,0.01427,3.0518e-05
+bugeon,session,Pvalb,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.0041971,0.0019296,13,16,0.0058558,0.11667
+bugeon,session,Pvalb,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.52934,0.53364,-0.0043072,0.0019261,3,16,-0.0058934,0.11667
+bugeon,session,Pvalb,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.52934,0.52945,-0.00011015,4.3495e-05,4,16,-6.7871e-05,0.024963
+bugeon,session,Pvalb,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.0041971,0.0019296,13,16,0.0058558,0.11667
+bugeon,session,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.54325,0.52934,0.013907,0.0021518,16,16,0.01445,3.0518e-05
+bugeon,session,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.54325,0.52934,0.013907,0.0021518,16,16,0.01445,3.0518e-05
+bugeon,session,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,16,0,
+bugeon,session,Pvalb,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.54325,0.53848,0.0047643,0.0023746,11,16,0.0046874,0.11667
+bugeon,session,Pvalb,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.54325,0.53848,0.0047643,0.0023746,11,16,0.0046874,0.11667
+bugeon,session,Pvalb,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,16,0,
+bugeon,session,Pvalb,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.54895,0.54594,0.0030105,0.0008623,12,16,0.0040596,0.0041809
+bugeon,session,Pvalb,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.54589,0.54594,-5.2855e-05,0.00013884,9,16,3.731e-05,1
+bugeon,session,Pvalb,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.54895,0.54589,0.0030633,0.00088707,12,16,0.0037099,0.0041809
+bugeon,session,Pvalb,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.5587,0.54594,0.012752,0.0027385,16,16,0.0094367,3.0518e-05
+bugeon,session,Pvalb,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.5587,0.54895,0.0097418,0.0023954,16,16,0.0060268,3.0518e-05
+bugeon,session,Sncg,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.48038,0.47464,0.0057407,0.0019772,11,14,0.0042595,0.005249
+bugeon,session,Sncg,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.48038,0.47249,0.0078961,0.0035347,10,14,0.0092531,0.049438
+bugeon,session,Sncg,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.0021554,0.0019898,9,14,0.003869,0.35754
+bugeon,session,Sncg,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.47419,0.47464,-0.00045465,0.00019502,2,14,-0.00028458,0.035278
+bugeon,session,Sncg,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.47249,0.47249,2.1019e-06,6.8812e-05,7,14,1.4107e-05,1
+bugeon,session,Sncg,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.00045675,0.00015394,11,14,0.0003883,0.0040283
+bugeon,session,Sncg,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.48038,0.47419,0.0061953,0.0020379,12,14,0.0054144,0.005249
+bugeon,session,Sncg,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.48038,0.47249,0.007894,0.003562,10,14,0.0092275,0.049438
+bugeon,session,Sncg,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0016986,0.0019312,9,14,0.0031512,0.35754
+bugeon,session,Sncg,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.48382,0.47464,0.0091745,0.0030397,10,14,0.0065599,0.010742
+bugeon,session,Sncg,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.48382,0.47249,0.01133,0.0029848,12,14,0.010452,0.001709
+bugeon,session,Sncg,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.0021554,0.0019898,9,14,0.003869,0.35754
+bugeon,session,Sncg,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.47242,0.47464,-0.0022225,0.0020105,5,14,-0.0038644,0.35754
+bugeon,session,Sncg,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.47242,0.47249,-6.7163e-05,0.00010856,7,14,2.2175e-05,0.85522
+bugeon,session,Sncg,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.0021554,0.0019898,9,14,0.003869,0.35754
+bugeon,session,Sncg,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.48382,0.47242,0.011397,0.0030308,12,14,0.010161,0.0023193
+bugeon,session,Sncg,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.48382,0.47242,0.011397,0.0030308,12,14,0.010161,0.0023193
+bugeon,session,Sncg,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,14,0,
+bugeon,session,Sncg,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.48382,0.48038,0.0034338,0.0039163,7,14,0.0003971,0.50159
+bugeon,session,Sncg,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.48382,0.48038,0.0034338,0.0039163,7,14,0.0003971,0.50159
+bugeon,session,Sncg,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,14,0,
+bugeon,session,Sncg,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.48508,0.48195,0.003129,0.0013816,9,14,0.0025239,0.049438
+bugeon,session,Sncg,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.48229,0.48195,0.00034667,0.00024841,10,14,0.00017859,0.15308
+bugeon,session,Sncg,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.48508,0.48229,0.0027823,0.0013563,9,14,0.0016614,0.1189
+bugeon,session,Sncg,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.49741,0.48195,0.01546,0.0038076,13,14,0.010588,0.00085449
+bugeon,session,Sncg,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.49741,0.48508,0.012331,0.0042807,12,14,0.006359,0.0085449
+bugeon,session,Sst,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.52219,0.52195,0.00023473,0.0024503,6,15,-0.0023936,0.89038
+bugeon,session,Sst,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.52219,0.5204,0.001786,0.00152,8,15,0.00012105,0.5614
+bugeon,session,Sst,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.0015513,0.0014617,11,15,0.0033878,0.33026
+bugeon,session,Sst,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.52191,0.52195,-4.1654e-05,0.00015302,5,15,-0.00012525,0.20776
+bugeon,session,Sst,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.52028,0.5204,-0.00012302,4.0161e-05,3,15,-0.00011873,0.0053711
+bugeon,session,Sst,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,-8.1361e-05,0.00014059,8,15,2.1743e-05,0.89038
+bugeon,session,Sst,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.52219,0.52191,0.00027639,0.002374,6,15,-0.002269,0.84692
+bugeon,session,Sst,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.52219,0.52028,0.0019091,0.0015329,8,15,0.00024217,0.45428
+bugeon,session,Sst,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0016327,0.0013824,11,15,0.0033818,0.3028
+bugeon,session,Sst,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.52363,0.52195,0.0016783,0.0066179,8,15,5.1191e-05,0.45428
+bugeon,session,Sst,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.52363,0.5204,0.0032297,0.0062317,9,15,0.0050484,0.18762
+bugeon,session,Sst,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.0015513,0.0014617,11,15,0.0033878,0.33026
+bugeon,session,Sst,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.52023,0.52195,-0.0017259,0.0014833,4,15,-0.0035391,0.33026
+bugeon,session,Sst,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.52023,0.5204,-0.0001746,7.6081e-05,5,15,-0.00011589,0.083252
+bugeon,session,Sst,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.0015513,0.0014617,11,15,0.0033878,0.33026
+bugeon,session,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.52363,0.52023,0.0034043,0.006241,9,15,0.0051085,0.16882
+bugeon,session,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.52363,0.52023,0.0034043,0.006241,9,15,0.0051085,0.16882
+bugeon,session,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,15,0,
+bugeon,session,Sst,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.52363,0.52219,0.0014436,0.0056523,10,15,0.0040269,0.16882
+bugeon,session,Sst,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.52363,0.52219,0.0014436,0.0056523,10,15,0.0040269,0.16882
+bugeon,session,Sst,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,15,0,
+bugeon,session,Sst,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.53558,0.53398,0.0015986,0.0013196,10,15,0.0020065,0.3028
+bugeon,session,Sst,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.53396,0.53398,-2.531e-05,0.00017253,8,15,0.00019491,0.93408
+bugeon,session,Sst,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.53558,0.53396,0.0016239,0.001358,10,15,0.0017141,0.33026
+bugeon,session,Sst,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.54453,0.53398,0.01055,0.0031621,14,15,0.0095227,0.0042725
+bugeon,session,Sst,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.54453,0.53558,0.0089517,0.0023853,14,15,0.0084676,0.0026245
+bugeon,session,Vip,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.49772,0.49972,-0.0019912,0.00060972,2,17,-0.0010176,0.00083923
+bugeon,session,Vip,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.49772,0.4974,0.00032861,0.0026911,11,17,0.0013148,0.64413
+bugeon,session,Vip,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.0023198,0.0022072,11,17,0.0014372,0.28416
+bugeon,session,Vip,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.4995,0.49972,-0.00021944,5.5614e-05,3,17,-0.00022929,0.0020905
+bugeon,session,Vip,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.49736,0.4974,-3.7374e-05,4.7527e-05,7,17,-4.1025e-05,0.35287
+bugeon,session,Vip,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.00018207,5.8436e-05,12,17,0.00025589,0.014999
+bugeon,session,Vip,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.49772,0.4995,-0.0017718,0.00063472,4,17,-0.00094012,0.0066528
+bugeon,session,Vip,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.49772,0.49736,0.00036598,0.0026737,11,17,0.0013117,0.61122
+bugeon,session,Vip,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0021378,0.0021722,11,17,0.0014472,0.28416
+bugeon,session,Vip,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.51101,0.49972,0.011298,0.0017974,16,17,0.01234,4.5776e-05
+bugeon,session,Vip,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.51101,0.4974,0.013618,0.0028388,16,17,0.0076809,3.0518e-05
+bugeon,session,Vip,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.0023198,0.0022072,11,17,0.0014372,0.28416
+bugeon,session,Vip,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.49711,0.49972,-0.0026062,0.0022667,6,17,-0.0015931,0.28416
+bugeon,session,Vip,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.49711,0.4974,-0.00028639,0.00012485,4,17,-0.00015379,0.0079041
+bugeon,session,Vip,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.0023198,0.0022072,11,17,0.0014372,0.28416
+bugeon,session,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.51101,0.49711,0.013905,0.0029352,16,17,0.0079989,3.0518e-05
+bugeon,session,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.51101,0.49711,0.013905,0.0029352,16,17,0.0079989,3.0518e-05
+bugeon,session,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,17,0,
+bugeon,session,Vip,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.51101,0.49772,0.01329,0.002216,16,17,0.014148,3.0518e-05
+bugeon,session,Vip,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.51101,0.49772,0.01329,0.002216,16,17,0.014148,3.0518e-05
+bugeon,session,Vip,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,17,0,
+bugeon,session,Vip,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.51059,0.51019,0.00040133,0.0005854,13,17,0.00097467,0.071411
+bugeon,session,Vip,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.51034,0.51019,0.00015197,0.00012473,11,17,0.00016041,0.14543
+bugeon,session,Vip,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.51059,0.51034,0.00024936,0.00060343,12,17,0.00081426,0.15938
+bugeon,session,Vip,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.52424,0.51019,0.014047,0.0026652,16,17,0.0098256,3.0518e-05
+bugeon,session,Vip,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.52424,0.51059,0.013645,0.0027709,16,17,0.008851,3.0518e-05
+bugeon,mouse,all,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.49888,0.4981,0.00078009,0.0025505,2,4,0.00062303,0.875
+bugeon,mouse,all,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.49888,0.49857,0.00030883,0.00032859,2,4,0.00019864,0.625
+bugeon,mouse,all,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,-0.00047127,0.0024926,2,4,0.000194,1
+bugeon,mouse,all,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.49799,0.4981,-0.00011031,4.0867e-05,1,4,-0.00012509,0.25
+bugeon,mouse,all,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.49852,0.49857,-5.189e-05,3.0305e-05,1,4,-3.9638e-05,0.25
+bugeon,mouse,all,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,5.8415e-05,5.2528e-05,3,4,3.5494e-05,0.375
+bugeon,mouse,all,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.49888,0.49799,0.0008904,0.002518,2,4,0.00077632,0.875
+bugeon,mouse,all,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.49888,0.49852,0.00036072,0.00031323,2,4,0.00021282,0.625
+bugeon,mouse,all,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,-0.00052968,0.0024721,2,4,5.8203e-05,1
+bugeon,mouse,all,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.51057,0.4981,0.012469,0.0025859,4,4,0.011379,0.125
+bugeon,mouse,all,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.51057,0.49857,0.011998,0.00068982,4,4,0.012423,0.125
+bugeon,mouse,all,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,-0.00047127,0.0024926,2,4,0.000194,1
+bugeon,mouse,all,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.49845,0.4981,0.00035197,0.0024988,2,4,-0.00034018,1
+bugeon,mouse,all,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.49845,0.49857,-0.0001193,3.3866e-05,0,4,-9.2421e-05,0.125
+bugeon,mouse,all,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,-0.00047127,0.0024926,2,4,0.000194,1
+bugeon,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.51057,0.49845,0.012117,0.00071283,4,4,0.012515,0.125
+bugeon,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.51057,0.49845,0.012117,0.00071283,4,4,0.012515,0.125
+bugeon,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,4,0,
+bugeon,mouse,all,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.51057,0.49888,0.011689,0.00094424,4,4,0.012541,0.125
+bugeon,mouse,all,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.51057,0.49888,0.011689,0.00094424,4,4,0.012541,0.125
+bugeon,mouse,all,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,4,0,
+bugeon,mouse,all,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.51213,0.51066,0.0014685,0.00066175,3,4,0.0017825,0.25
+bugeon,mouse,all,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.51071,0.51066,5.0574e-05,0.00020301,2,4,-2.7367e-05,1
+bugeon,mouse,all,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.51213,0.51071,0.0014179,0.00074433,3,4,0.0016118,0.25
+bugeon,mouse,all,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.52673,0.51066,0.016066,0.0032043,4,4,0.015504,0.125
+bugeon,mouse,all,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.52673,0.51213,0.014598,0.0026047,4,4,0.013721,0.125
+allen,mouse,all,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.32492,0.29967,0.025249,0.0042774,40,46,0.020515,1.2783e-07
+allen,mouse,all,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.32492,0.27836,0.046556,0.010373,38,46,0.026357,1.5147e-07
+allen,mouse,all,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.021307,0.0067941,29,46,0.0088829,0.013406
+allen,mouse,all,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.29379,0.29967,-0.005884,0.0008363,7,46,-0.0063232,2.5195e-08
+allen,mouse,all,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.27737,0.27836,-0.00098838,0.0018006,20,46,-0.00050259,0.32332
+allen,mouse,all,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.0048956,0.0020041,34,46,0.0041743,0.003414
+allen,mouse,all,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.32492,0.29379,0.031133,0.0047111,39,46,0.026467,1.1484e-08
+allen,mouse,all,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.32492,0.27737,0.047545,0.010408,42,46,0.023055,6.8646e-09
+allen,mouse,all,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.016412,0.0068694,26,46,0.0041787,0.076614
+allen,mouse,all,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.34701,0.29967,0.047341,0.0053235,43,46,0.045048,1.5632e-12
+allen,mouse,all,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.34701,0.27836,0.068648,0.011105,45,46,0.041128,8.5265e-14
+allen,mouse,all,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.021307,0.0067941,29,46,0.0088829,0.013406
+allen,mouse,all,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.27753,0.29967,-0.022145,0.0067694,17,46,-0.012163,0.0070831
+allen,mouse,all,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.27753,0.27836,-0.00083722,0.00025903,9,46,-0.00081987,5.6527e-05
+allen,mouse,all,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.021307,0.0067941,29,46,0.0088829,0.013406
+allen,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.34701,0.27753,0.069486,0.011056,45,46,0.042423,8.5265e-14
+allen,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.34701,0.27753,0.069486,0.011056,45,46,0.042423,8.5265e-14
+allen,mouse,all,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,46,0,
+allen,mouse,all,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.34701,0.32492,0.022092,0.0033649,39,46,0.026578,4.3593e-07
+allen,mouse,all,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.34701,0.32492,0.022092,0.0033649,39,46,0.026578,4.3593e-07
+allen,mouse,all,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,46,0,
+allen,mouse,all,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.42787,0.40393,0.023948,0.0059657,43,46,0.01477,1.9466e-07
+allen,mouse,all,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.40614,0.40393,0.0022163,0.0017491,20,46,-0.00011498,0.75363
+allen,mouse,all,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.42787,0.40614,0.021732,0.004926,43,46,0.015285,4.0296e-07
+allen,mouse,all,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.44755,0.40393,0.043621,0.0060437,44,46,0.035202,3.6928e-10
+allen,mouse,all,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.44755,0.42787,0.019673,0.003508,42,46,0.016976,4.4196e-08
+allen,mouse,Cux2,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.3584,0.34437,0.01403,0.0031791,12,13,0.016776,0.01709
+allen,mouse,Cux2,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.3584,0.35832,7.6985e-05,0.00080802,8,13,0.00098149,0.27344
+allen,mouse,Cux2,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,-0.013953,0.0023967,1,13,-0.016428,0.00073242
+allen,mouse,Cux2,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.33838,0.34437,-0.0059867,0.0012715,2,13,-0.0059946,0.0012207
+allen,mouse,Cux2,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.35407,0.35832,-0.0042523,0.0011713,2,13,-0.0039969,0.003418
+allen,mouse,Cux2,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.0017345,0.0015853,10,13,0.0012861,0.16772
+allen,mouse,Cux2,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.3584,0.33838,0.020017,0.0038311,12,13,0.022916,0.0024414
+allen,mouse,Cux2,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.3584,0.35407,0.0043292,0.0016054,12,13,0.0043369,0.013428
+allen,mouse,Cux2,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,-0.015687,0.0029163,1,13,-0.018579,0.001709
+allen,mouse,Cux2,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.3852,0.34437,0.040833,0.0041232,13,13,0.041151,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.3852,0.35832,0.02688,0.0030612,13,13,0.025217,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,-0.013953,0.0023967,1,13,-0.016428,0.00073242
+allen,mouse,Cux2,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.35762,0.34437,0.013247,0.0024852,12,13,0.015629,0.0024414
+allen,mouse,Cux2,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.35762,0.35832,-0.00070636,0.00016031,1,13,-0.0007523,0.0012207
+allen,mouse,Cux2,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,-0.013953,0.0023967,1,13,-0.016428,0.00073242
+allen,mouse,Cux2,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.3852,0.35762,0.027587,0.003054,13,13,0.027171,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.3852,0.35762,0.027587,0.003054,13,13,0.027171,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,13,0,
+allen,mouse,Cux2,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.3852,0.3584,0.026803,0.0029868,13,13,0.026634,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.3852,0.3584,0.026803,0.0029868,13,13,0.026634,0.00024414
+allen,mouse,Cux2,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,13,0,
+allen,mouse,Cux2,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.44083,0.42776,0.013075,0.00057827,13,13,0.014199,0.00024414
+allen,mouse,Cux2,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.42757,0.42776,-0.00018825,0.00065824,4,13,-0.000193,0.54175
+allen,mouse,Cux2,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.44083,0.42757,0.013263,0.00085941,13,13,0.012934,0.00024414
+allen,mouse,Cux2,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.457,0.42776,0.029238,0.0016508,13,13,0.027575,0.00024414
+allen,mouse,Cux2,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.457,0.44083,0.016163,0.0014198,13,13,0.016911,0.00024414
+allen,mouse,Sst,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.39708,0.38018,0.0169,0.0079736,9,12,0.025804,0.052246
+allen,mouse,Sst,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.39708,0.35846,0.038623,0.010654,11,12,0.045822,0.003418
+allen,mouse,Sst,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.021723,0.0050901,11,12,0.021937,0.0024414
+allen,mouse,Sst,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.37436,0.38018,-0.0058186,0.0021654,3,12,-0.0077242,0.026855
+allen,mouse,Sst,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.35922,0.35846,0.00075966,0.0012274,7,12,0.00083046,0.46973
+allen,mouse,Sst,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.0065782,0.0024746,9,12,0.009342,0.026855
+allen,mouse,Sst,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.39708,0.37436,0.022718,0.009653,8,12,0.036403,0.04248
+allen,mouse,Sst,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.39708,0.35922,0.037863,0.010573,11,12,0.04569,0.003418
+allen,mouse,Sst,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.015145,0.0050979,9,12,0.01401,0.012207
+allen,mouse,Sst,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.40929,0.38018,0.029109,0.007195,10,12,0.032277,0.0068359
+allen,mouse,Sst,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.40929,0.35846,0.050833,0.0077955,12,12,0.04698,0.00048828
+allen,mouse,Sst,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.021723,0.0050901,11,12,0.021937,0.0024414
+allen,mouse,Sst,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.35773,0.38018,-0.022445,0.0052851,1,12,-0.022425,0.0024414
+allen,mouse,Sst,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.35773,0.35846,-0.00072182,0.00031613,3,12,-0.00066497,0.026855
+allen,mouse,Sst,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.021723,0.0050901,11,12,0.021937,0.0024414
+allen,mouse,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.40929,0.35773,0.051555,0.0077698,12,12,0.048666,0.00048828
+allen,mouse,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.40929,0.35773,0.051555,0.0077698,12,12,0.048666,0.00048828
+allen,mouse,Sst,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,12,0,
+allen,mouse,Sst,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.40929,0.39708,0.01221,0.008023,8,12,0.0048961,0.26611
+allen,mouse,Sst,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.40929,0.39708,0.01221,0.008023,8,12,0.0048961,0.26611
+allen,mouse,Sst,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,12,0,
+allen,mouse,Sst,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.52072,0.52027,0.00044589,0.0061656,9,12,0.0069522,0.56934
+allen,mouse,Sst,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.52025,0.52027,-2.459e-05,0.0014837,6,12,9.6081e-05,0.96973
+allen,mouse,Sst,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.52072,0.52025,0.00047048,0.0072178,9,12,0.0080171,0.56934
+allen,mouse,Sst,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.5426,0.52027,0.022329,0.010876,10,12,0.031919,0.04248
+allen,mouse,Sst,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.5426,0.52072,0.021884,0.012735,10,12,0.019514,0.092285
+allen,mouse,Vip,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.28683,0.26401,0.02282,0.0060715,10,12,0.025055,0.0068359
+allen,mouse,Vip,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.28683,0.25017,0.036657,0.013167,10,12,0.034618,0.0092773
+allen,mouse,Vip,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.013837,0.0083198,8,12,0.0060887,0.2334
+allen,mouse,Vip,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.25829,0.26401,-0.0057208,0.0014764,1,12,-0.0065758,0.0048828
+allen,mouse,Vip,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.24932,0.25017,-0.00084818,0.002239,6,12,0.00019753,0.67725
+allen,mouse,Vip,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.0048726,0.0026125,9,12,0.0054925,0.052246
+allen,mouse,Vip,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.28683,0.25829,0.028541,0.0067314,10,12,0.026204,0.0024414
+allen,mouse,Vip,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.28683,0.24932,0.037505,0.01311,10,12,0.031594,0.0092773
+allen,mouse,Vip,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.0089644,0.0076843,8,12,0.0041787,0.38037
+allen,mouse,Vip,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.30275,0.26401,0.038746,0.007557,11,12,0.044048,0.00097656
+allen,mouse,Vip,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.30275,0.25017,0.052583,0.01335,11,12,0.042462,0.0014648
+allen,mouse,Vip,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.013837,0.0083198,8,12,0.0060887,0.2334
+allen,mouse,Vip,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.24911,0.26401,-0.014898,0.008151,4,12,-0.0085371,0.10986
+allen,mouse,Vip,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.24911,0.25017,-0.0010614,0.00047006,2,12,-0.0011581,0.04248
+allen,mouse,Vip,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.013837,0.0083198,8,12,0.0060887,0.2334
+allen,mouse,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.30275,0.24911,0.053644,0.013149,11,12,0.043109,0.0014648
+allen,mouse,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.30275,0.24911,0.053644,0.013149,11,12,0.043109,0.0014648
+allen,mouse,Vip,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,12,0,
+allen,mouse,Vip,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.30275,0.28683,0.015926,0.0078954,9,12,0.025988,0.063965
+allen,mouse,Vip,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.30275,0.28683,0.015926,0.0078954,9,12,0.025988,0.063965
+allen,mouse,Vip,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,12,0,
+allen,mouse,Vip,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.38433,0.36098,0.023353,0.00401,12,12,0.021472,0.00048828
+allen,mouse,Vip,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.36274,0.36098,0.0017624,0.0017451,6,12,0.00022756,0.8501
+allen,mouse,Vip,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.38433,0.36274,0.021591,0.0035283,12,12,0.021245,0.00048828
+allen,mouse,Vip,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.40419,0.36098,0.043217,0.0043263,12,12,0.043417,0.00048828
+allen,mouse,Vip,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.40419,0.38433,0.019864,0.0027824,12,12,0.016104,0.00048828
+allen,mouse,Pvalb,ridge,true label,none,gain over no label,balanced (old),r_d,r_b,0.23114,0.17531,0.055825,0.012953,9,9,0.050821,0.0039062
+allen,mouse,Pvalb,ridge,true label,none,gain over no label,uniform (new),r_d,r_k1,0.23114,0.093667,0.13747,0.033408,9,9,0.096412,0.0039062
+allen,mouse,Pvalb,ridge,true label,none,gain over no label,new - old gain,r_d-r_k1,r_d-r_b,,,0.081644,0.021246,9,9,0.053565,0.0039062
+allen,mouse,Pvalb,ridge,shuffled label,none,gain over no label,balanced (old),r_e_bal,r_b,0.16927,0.17531,-0.0060403,0.0020005,1,9,-0.0064652,0.027344
+allen,mouse,Pvalb,ridge,shuffled label,none,gain over no label,uniform (new),r_e_eq,r_k1,0.094875,0.093667,0.0012085,0.0086747,5,9,0.0077912,1
+allen,mouse,Pvalb,ridge,shuffled label,none,gain over no label,new - old gain,r_e_eq-r_k1,r_e_bal-r_b,,,0.0072487,0.0091276,6,9,0.008297,0.73438
+allen,mouse,Pvalb,ridge,true label,shuffled label,gain over shuffled control,balanced (old),r_d,r_e_bal,0.23114,0.16927,0.061866,0.01411,9,9,0.057286,0.0039062
+allen,mouse,Pvalb,ridge,true label,shuffled label,gain over shuffled control,uniform (new),r_d,r_e_eq,0.23114,0.094875,0.13626,0.035148,9,9,0.085756,0.0039062
+allen,mouse,Pvalb,ridge,true label,shuffled label,gain over shuffled control,new - old gain,r_d-r_e_eq,r_d-r_e_bal,,,0.074396,0.023802,8,9,0.063571,0.0078125
+allen,mouse,Pvalb,ridge,activity clusters,none,gain over no label,balanced (old),r_sel,r_b,0.26782,0.17531,0.092511,0.015746,9,9,0.084702,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,none,gain over no label,uniform (new),r_sel,r_k1,0.26782,0.093667,0.17415,0.035843,9,9,0.13827,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,none,gain over no label,new - old gain,r_sel-r_k1,r_sel-r_b,,,0.081644,0.021246,9,9,0.053565,0.0039062
+allen,mouse,Pvalb,ridge,shuffled clusters,none,gain over no label,balanced (old),r_selsh,r_b,0.092786,0.17531,-0.082526,0.020986,0,9,-0.053922,0.0039062
+allen,mouse,Pvalb,ridge,shuffled clusters,none,gain over no label,uniform (new),r_selsh,r_k1,0.092786,0.093667,-0.00088126,0.0011275,3,9,-0.00078353,0.42578
+allen,mouse,Pvalb,ridge,shuffled clusters,none,gain over no label,new - old gain,r_selsh-r_k1,r_selsh-r_b,,,0.081644,0.021246,9,9,0.053565,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,balanced (old),r_sel,r_selsh,0.26782,0.092786,0.17504,0.035521,9,9,0.13862,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,uniform (new),r_sel,r_selsh,0.26782,0.092786,0.17504,0.035521,9,9,0.13862,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,shuffled clusters,gain over shuffled control,new - old gain,r_sel-r_selsh,r_sel-r_selsh,,,0,0,0,9,0,
+allen,mouse,Pvalb,ridge,activity clusters,true label,clusters vs true label,balanced (old),r_sel,r_d,0.26782,0.23114,0.036685,0.0045457,9,9,0.038043,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,true label,clusters vs true label,uniform (new),r_sel,r_d,0.26782,0.23114,0.036685,0.0045457,9,9,0.038043,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters,true label,clusters vs true label,new - old gain,r_sel-r_d,r_sel-r_d,,,0,0,0,9,0,
+allen,mouse,Pvalb,MLP,true label,none,gain over no label,balanced (old),m_m2_bal,m_m1_bal,0.34342,0.27163,0.071782,0.022887,9,9,0.035192,0.0039062
+allen,mouse,Pvalb,MLP,shuffled label,none,gain over no label,balanced (old),m_m3_bal,m_m1_bal,0.28092,0.27163,0.0092826,0.0083213,4,9,-5.731e-05,0.65234
+allen,mouse,Pvalb,MLP,true label,shuffled label,gain over shuffled control,balanced (old),m_m2_bal,m_m3_bal,0.34342,0.28092,0.0625,0.016782,9,9,0.031815,0.0039062
+allen,mouse,Pvalb,MLP,activity features,none,gain over no label,balanced (old),m_cont_bal,m_m1_bal,0.36496,0.27163,0.093325,0.01927,9,9,0.067348,0.0039062
+allen,mouse,Pvalb,MLP,activity features,true label,features vs true label,balanced (old),m_cont_bal,m_m2_bal,0.36496,0.34342,0.021542,0.0058698,7,9,0.021778,0.019531

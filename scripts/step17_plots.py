@@ -46,17 +46,17 @@ def save(fig, name):
 
 
 def fmt_p(p):
-    return "p n/a" if not np.isfinite(p) else (f"p {p:.1e}" if p < 1e-3 else f"p {p:.2g}")
+    return "p n/a" if not np.isfinite(p) else (f"p {p:.0e}".replace("e-0", "e-") if p < 1e-3 else f"p {p:.2g}")
 
 
-def legend(ax):
+def legend(ax, loc="upper right"):
     ax.scatter([], [], color=OLD, s=14, label="balanced (old)")
     ax.scatter([], [], color=NEW, s=14, label="uniform (new)")
-    ax.legend(frameon=False, loc="upper right", fontsize=7)
+    ax.legend(frameon=False, loc=loc, fontsize=7)
 
 
 def uniform_plot(U, G):
-    fig, axes = plt.subplots(2, 2, figsize=(13, 7.5))
+    fig, axes = plt.subplots(2, 2, figsize=(16, 8.5))
     rng = np.random.default_rng(0)
     for i, (ds, level, title) in enumerate(DS):
         u = U[(U.dataset == ds) & (U.level == level)]
@@ -83,7 +83,7 @@ def uniform_plot(U, G):
             ax.set_xticks(range(len(PANEL[fam])))
             ax.set_xticklabels([f"{SHORT[a]}\n- {SHORT[b]}" for a, b in PANEL[fam]], fontsize=7)
             ax.set_ylabel(f"score gain ({'session' if level == 'session' else 'mouse'})")
-            ax.set_title(f"{title}: {fam}", fontsize=9, loc="left", color=INK)
+            ax.set_title(f"{title}: {fam}", fontsize=9, loc="left", color=INK, pad=16)
             ax.text(1.5, 1.0, "gain over no label", transform=ax.get_xaxis_transform(), ha="center", va="bottom",
                     fontsize=7, color=INK2)
             ax.text(4.5, 1.0, "gain over shuffled control", transform=ax.get_xaxis_transform(), ha="center",
@@ -118,7 +118,7 @@ def scores_plot(U):
             ax.set_title(f"{title.split(' (')[0]}: {fam}", fontsize=9, loc="left", color=INK)
             ax.set_ylabel("score (1 - SSE / SSE copy-last)")
             ax.grid(axis="y", color="#eeeeee", lw=0.6)
-    legend(axes[-1])
+    legend(axes[0], "upper left")
     fig.suptitle("Step 17: mean score per variant over units (mean ± sem); old = balanced, new = uniform",
                  fontsize=10, color=INK)
     fig.tight_layout()

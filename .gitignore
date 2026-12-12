@@ -23,3 +23,6 @@ results/**/optotag_units_*.csv
 
 # Python virtual environment
 .venv/
+
+# Python bytecode
+__pycache__/

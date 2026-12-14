@@ -27,6 +27,7 @@ PANELS = [("bugeon", "session", "all", "Bugeon"), ("allen", "mouse", "all", "All
           ("allen", "mouse", "Cux2", "Allen, Cux2 only")]
 COMP = [("hand", "none"), ("learned", "none"), ("learned_other", "none"), ("hand_learned", "none"),
         ("learned", "hand"), ("learned", "learned_other"), ("hand_learned", "hand")]
+PLURAL = {"session": "sessions", "mouse": "mice"}
 SHORT = {"none": "none", "hand": "hand", "learned": "learned", "learned_other": "control", "hand_learned": "hand+learned"}
 
 plt.rcParams.update({"font.size": 8, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
@@ -69,51 +70,64 @@ def gains_plot(U, G):
         ax.set_xticks(range(len(COMP)))
         ax.set_xticklabels([f"{SHORT[a]}\n− {SHORT[b]}" for a, b in COMP], fontsize=7)
         ax.set_ylabel("score difference (held-out unit)")
-        ax.set_title(f"{title} ({len(u)} {unit}s)", color=INK, pad=22)
+        ax.set_title(f"{title} ({len(u)} {PLURAL[unit]})", color=INK, pad=22)
     fig.suptitle("Step 18: learned vs hand-made neuron features (dots = units; marker = mean ± sem; "
                  "units up / Wilcoxon p; left of dotted line: gain over no feature)", fontsize=9, color=INK)
     fig.tight_layout()
     save(fig, "step18_gains")
 
 
-def history_plot(H):
-    fig, axes = plt.subplots(1, 3, figsize=(14, 4))
-    xs = {"3 min": 3, "10 min": 10, "30 min": 30}
+def history_plot(U):
+    """Gain over none per unit, median and interquartile range. Medians, because with 3-10 min of history
+    a few Allen units have hand-feature scores far below zero (down to about -100), which swamp the mean.
+    Points below the axis floor are drawn at the floor as a down triangle with their median written next to it."""
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4.2))
+    hs = [("h3", 3), ("h10", 10), ("h30", 30), ("full", None)]
     for ax, (ds, unit, subset, title) in zip(axes, PANELS):
-        h = H[(H.dataset == ds) & (H.unit == unit) & (H.subset == subset)]
-        if not len(h):
+        u = U[(U.dataset == ds) & (U.level == unit) & (U.subset == subset)]
+        if not len(u):
             ax.set_visible(False)
             continue
+        full_x = {"bugeon": 91.5, "allen": 51.2}[ds]
+        floor = -0.1 if ds == "allen" else -0.08
         ax.axhline(0, color=GRID, lw=1, zorder=0)
-        full_x, ends = 0, []
+        ends = []
         for v in ["hand", "learned", "learned_other", "hand_learned"]:
-            d = h[h.variant == v].copy()
-            if not len(d):
-                continue
-            full_min = {"bugeon": 91.5, "allen": 51.2}[ds]
-            d["x"] = d.history.map(lambda s: xs.get(s, full_min))
-            full_x = max(full_x, full_min)
-            d = d.sort_values("x")
-            ax.errorbar(d.x, d.gain_mean, yerr=d.gain_sem, color=COL[v], lw=2, marker="o", ms=4, capsize=2)
-            ends.append([d.gain_mean.iloc[-1], LAB[v].replace("\n", " "), d.x.iloc[-1]])
-        # end labels, pushed apart so they do not overlap
-        ends.sort()
+            rows = []
+            for h, x in hs:
+                d = (u[f"{v}_{h}"] - u[f"none_{h}"]).dropna()
+                rows.append((x or full_x, d.median(), d.quantile(0.25), d.quantile(0.75)))
+            x, med, q1, q3 = map(np.array, zip(*rows))
+            shown = np.maximum(med, floor)
+            ax.vlines(x, np.maximum(q1, floor), np.maximum(q3, floor), color=COL[v], lw=1.2, alpha=0.6)
+            ax.plot(x, shown, color=COL[v], lw=2, zorder=3)
+            ok = med >= floor
+            ax.scatter(x[ok], shown[ok], color=COL[v], s=18, zorder=4)
+            ax.scatter(x[~ok], shown[~ok], color=COL[v], s=36, marker="v", zorder=4)
+            for xi, mi in zip(x[~ok], med[~ok]):
+                ax.annotate(f"{SHORT[v]}: {mi:.2f}", (xi, floor), xytext=(9, 5 + 9 * len([e for e in ends if e[0] == "off" and e[1] == xi])),
+                            textcoords="offset points", fontsize=6.5, color=INK)
+                ends.append(["off", xi])
+            ends.append([shown[-1], LAB[v].replace("\n", " "), x[-1]])
+        lab = sorted([e for e in ends if e[0] != "off"])
+        ax.set_ylim(bottom=floor * 1.08)
         lo, hi = ax.get_ylim()
         gap = 0.06 * (hi - lo)
-        for i in range(1, len(ends)):
-            ends[i][0] = max(ends[i][0], ends[i - 1][0] + gap)
-        for y, lab, x in ends:
-            ax.annotate(lab, (x, y), xytext=(6, 0), textcoords="offset points", va="center", fontsize=7, color=INK)
+        for i in range(1, len(lab)):
+            lab[i][0] = max(lab[i][0], lab[i - 1][0] + gap)
+        ax.set_ylim(lo, max(hi, lab[-1][0] + gap / 2))
+        for y, name, x in lab:
+            ax.annotate(name, (x, y), xytext=(6, 0), textcoords="offset points", va="center", fontsize=7, color=INK)
         ax.set_xscale("log")
         ax.minorticks_off()
         ax.set_xticks([3, 10, 30, full_x])
         ax.set_xticklabels(["3", "10", "30", f"full\n(~{full_x:.0f})"])
-        ax.set_xlim(2.5, full_x * 2.2)
+        ax.set_xlim(2.5, full_x * 2.4)
         ax.set_xlabel("history of the held-out neuron (min of its train part)")
-        ax.set_ylabel("gain over no feature (mean ± sem)")
-        ax.set_title(f"{title} ({int(h.n_units.max())} {unit}s)", color=INK)
-    fig.suptitle("Step 18: how much history the features need (same fitted models, history cut at test time)",
-                 fontsize=9, color=INK)
+        ax.set_ylabel("gain over no feature (median, IQR)")
+        ax.set_title(f"{title} ({len(u)} {PLURAL[unit]})", color=INK)
+    fig.suptitle("Step 18: how much history the features need (same fitted models, history cut at test time; "
+                 "▼ = median below the axis, value written)", fontsize=9, color=INK)
     fig.tight_layout()
     save(fig, "step18_history")
 
@@ -206,7 +220,7 @@ def main():
     U = pd.read_csv(RES / "unit_scores.csv")
     G = pd.read_csv(RES / "gains.csv")
     gains_plot(U, G)
-    history_plot(pd.read_csv(RES / "history.csv"))
+    history_plot(U)
     types_plot(G)
     if (RES / "probe.csv").exists():
         probe_plot(pd.read_csv(RES / "probe.csv"))

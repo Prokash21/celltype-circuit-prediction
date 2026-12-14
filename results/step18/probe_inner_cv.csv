@@ -79,3 +79,53 @@ bugeon,all types,"hand, after the 16-dim layer",3,2,0.1,0.3867
 bugeon,inhibitory only (5 types),learned (16),3,2,10,0.4293
 bugeon,inhibitory only (5 types),learned part of hand + learned (16),3,2,0.01,0.3247
 bugeon,inhibitory only (5 types),"hand, after the 16-dim layer",3,2,1,0.4777
+allen,all types,learned (16),0,0,10,0.8604
+allen,all types,learned part of hand + learned (16),0,0,10,0.7365
+allen,all types,"hand, after the 16-dim layer",0,0,1,0.8548
+allen,all types,hand S vector (all features),0,0,0.1,0.8532
+allen,all types,learned (16),0,1,10,0.8772
+allen,all types,learned part of hand + learned (16),0,1,10,0.6909
+allen,all types,"hand, after the 16-dim layer",0,1,0.1,0.867
+allen,all types,learned (16),0,2,1,0.8131
+allen,all types,learned part of hand + learned (16),0,2,0.01,0.695
+allen,all types,"hand, after the 16-dim layer",0,2,0.1,0.8537
+allen,all types,learned (16),1,0,10,0.8456
+allen,all types,learned part of hand + learned (16),1,0,10,0.7145
+allen,all types,"hand, after the 16-dim layer",1,0,0.1,0.85
+allen,all types,hand S vector (all features),1,0,1,0.8741
+allen,all types,learned (16),1,1,10,0.8105
+allen,all types,learned part of hand + learned (16),1,1,10,0.8198
+allen,all types,"hand, after the 16-dim layer",1,1,0.01,0.8542
+allen,all types,learned (16),1,2,10,0.7774
+allen,all types,learned part of hand + learned (16),1,2,10,0.8165
+allen,all types,"hand, after the 16-dim layer",1,2,0.01,0.8573
+allen,all types,learned (16),2,0,10,0.8403
+allen,all types,learned part of hand + learned (16),2,0,10,0.6718
+allen,all types,"hand, after the 16-dim layer",2,0,1,0.8451
+allen,all types,hand S vector (all features),2,0,0.1,0.8712
+allen,all types,learned (16),2,1,10,0.7948
+allen,all types,learned part of hand + learned (16),2,1,10,0.7355
+allen,all types,"hand, after the 16-dim layer",2,1,10,0.857
+allen,all types,learned (16),2,2,10,0.8391
+allen,all types,learned part of hand + learned (16),2,2,10,0.7452
+allen,all types,"hand, after the 16-dim layer",2,2,0.01,0.8322
+allen,all types,learned (16),3,0,10,0.8274
+allen,all types,learned part of hand + learned (16),3,0,10,0.8235
+allen,all types,"hand, after the 16-dim layer",3,0,0.01,0.8859
+allen,all types,hand S vector (all features),3,0,0.01,0.8749
+allen,all types,learned (16),3,1,10,0.8391
+allen,all types,learned part of hand + learned (16),3,1,10,0.7079
+allen,all types,"hand, after the 16-dim layer",3,1,0.01,0.893
+allen,all types,learned (16),3,2,10,0.8265
+allen,all types,learned part of hand + learned (16),3,2,10,0.79
+allen,all types,"hand, after the 16-dim layer",3,2,0.01,0.8848
+allen,all types,learned (16),4,0,10,0.7976
+allen,all types,learned part of hand + learned (16),4,0,10,0.6461
+allen,all types,"hand, after the 16-dim layer",4,0,0.01,0.8586
+allen,all types,hand S vector (all features),4,0,0.1,0.8613
+allen,all types,learned (16),4,1,10,0.8505
+allen,all types,learned part of hand + learned (16),4,1,10,0.8185
+allen,all types,"hand, after the 16-dim layer",4,1,1,0.8599
+allen,all types,learned (16),4,2,10,0.7979
+allen,all types,learned part of hand + learned (16),4,2,10,0.723
+allen,all types,"hand, after the 16-dim layer",4,2,0.01,0.8605

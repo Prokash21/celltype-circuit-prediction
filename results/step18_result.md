@@ -90,3 +90,7 @@ Test with full history (17 sessions; 4 mice):
 | hand + learned − hand | +0.001 | — | — | 4/4 |
 
 With short history, learned beats hand: at 3 min, +0.068 (17/17); at 10 min, +0.019 (16/17). At 30 min they are about equal (+0.003, 11/17, p 0.08). The final verdict is in Task 4.
+
+## Task 3: all Allen folds (interim)
+
+75 fits (5 folds × 5 variants × 3 seeds) in 5,478 s with 4 workers. Mean time per fit: none 97 s, hand 149 s, learned 389 s, control 399 s, hand + learned 418 s. On validation, every fold has the same order as Bugeon: hand + learned < hand < learned < control < none. The test analysis is in Task 4 below.

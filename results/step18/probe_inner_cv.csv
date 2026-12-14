@@ -1,0 +1,27 @@
+dataset,task,features,fold,seed,C,inner_bacc
+bugeon,all types,learned (16),0,0,1,0.408
+bugeon,all types,learned part of hand + learned (16),0,0,0.1,0.3245
+bugeon,all types,"hand, after the 16-dim layer",0,0,0.1,0.4087
+bugeon,all types,hand S vector (all features),0,0,0.01,0.3495
+bugeon,inhibitory only (5 types),learned (16),0,0,10,0.5222
+bugeon,inhibitory only (5 types),learned part of hand + learned (16),0,0,0.01,0.3871
+bugeon,inhibitory only (5 types),"hand, after the 16-dim layer",0,0,0.1,0.5259
+bugeon,inhibitory only (5 types),hand S vector (all features),0,0,0.01,0.4922
+bugeon,all types,learned (16),0,1,0.1,0.3591
+bugeon,all types,learned part of hand + learned (16),0,1,10,0.2946
+bugeon,all types,"hand, after the 16-dim layer",0,1,0.01,0.3972
+bugeon,inhibitory only (5 types),learned (16),0,1,1,0.4761
+bugeon,inhibitory only (5 types),learned part of hand + learned (16),0,1,0.01,0.3871
+bugeon,inhibitory only (5 types),"hand, after the 16-dim layer",0,1,0.1,0.4999
+bugeon,all types,learned (16),0,2,0.01,0.4309
+bugeon,all types,learned part of hand + learned (16),0,2,10,0.2832
+bugeon,all types,"hand, after the 16-dim layer",0,2,0.01,0.4148
+bugeon,inhibitory only (5 types),learned (16),0,2,0.1,0.5493
+bugeon,inhibitory only (5 types),learned part of hand + learned (16),0,2,10,0.3303
+bugeon,inhibitory only (5 types),"hand, after the 16-dim layer",0,2,0.01,0.5291
+bugeon,all types,hand S vector (all features),1,0,0.01,0.319
+bugeon,inhibitory only (5 types),hand S vector (all features),1,0,0.1,0.462
+bugeon,all types,hand S vector (all features),2,0,0.01,0.3047
+bugeon,inhibitory only (5 types),hand S vector (all features),2,0,0.01,0.4582
+bugeon,all types,hand S vector (all features),3,0,0.01,0.339
+bugeon,inhibitory only (5 types),hand S vector (all features),3,0,0.01,0.4881

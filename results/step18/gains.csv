@@ -1,0 +1,95 @@
+dataset,unit,subset,history,a,b,what,score_a,score_b,gain,gain_sem,units_up,n_units,median_gain,p
+bugeon,session,all,h3,hand,none,gain over no feature,0.48264,0.50773,-0.025094,0.012193,1,6,-0.0314,0.15625
+bugeon,session,all,h3,learned,none,gain over no feature,0.51907,0.50773,0.011337,0.0022535,6,6,0.011145,0.03125
+bugeon,session,all,h3,learned_other,none,gain over no feature,0.50934,0.50773,0.0016056,0.00035182,6,6,0.0020776,0.03125
+bugeon,session,all,h3,hand_learned,none,gain over no feature,0.48007,0.50773,-0.027663,0.012577,1,6,-0.034287,0.09375
+bugeon,session,all,h3,learned,hand,learned vs hand,0.51907,0.48264,0.036431,0.012036,6,6,0.042375,0.03125
+bugeon,session,all,h3,learned,learned_other,learned vs control,0.51907,0.50934,0.0097318,0.0021607,6,6,0.009778,0.03125
+bugeon,session,all,h3,hand_learned,hand,adding learned to hand,0.48007,0.48264,-0.0025696,0.00071768,0,6,-0.0018579,0.03125
+bugeon,session,all,h3,hand_learned,learned,adding hand to learned,0.48007,0.51907,-0.039001,0.012458,0,6,-0.044319,0.03125
+bugeon,session,all,h10,hand,none,gain over no feature,0.51331,0.50773,0.0055715,0.0046455,4,6,0.0046183,0.3125
+bugeon,session,all,h10,learned,none,gain over no feature,0.52192,0.50773,0.014183,0.0019817,6,6,0.013369,0.03125
+bugeon,session,all,h10,learned_other,none,gain over no feature,0.50938,0.50773,0.0016429,0.00037026,6,6,0.0020547,0.03125
+bugeon,session,all,h10,hand_learned,none,gain over no feature,0.51471,0.50773,0.0069804,0.0042967,5,6,0.0054906,0.15625
+bugeon,session,all,h10,learned,hand,learned vs hand,0.52192,0.51331,0.0086112,0.0034501,5,6,0.0093152,0.09375
+bugeon,session,all,h10,learned,learned_other,learned vs control,0.52192,0.50938,0.01254,0.0017512,6,6,0.012004,0.03125
+bugeon,session,all,h10,hand_learned,hand,adding learned to hand,0.51471,0.51331,0.001409,0.00053855,5,6,0.0017276,0.09375
+bugeon,session,all,h10,hand_learned,learned,adding hand to learned,0.51471,0.52192,-0.0072022,0.0029754,1,6,-0.0075007,0.09375
+bugeon,session,all,h30,hand,none,gain over no feature,0.52495,0.50773,0.017221,0.0037809,6,6,0.015903,0.03125
+bugeon,session,all,h30,learned,none,gain over no feature,0.52332,0.50773,0.015591,0.0018174,6,6,0.014586,0.03125
+bugeon,session,all,h30,learned_other,none,gain over no feature,0.50937,0.50773,0.0016326,0.00036547,6,6,0.0020506,0.03125
+bugeon,session,all,h30,hand_learned,none,gain over no feature,0.52585,0.50773,0.018111,0.0037421,6,6,0.016519,0.03125
+bugeon,session,all,h30,learned,hand,learned vs hand,0.52332,0.52495,-0.0016297,0.0022282,1,6,-0.0020985,0.3125
+bugeon,session,all,h30,learned,learned_other,learned vs control,0.52332,0.50937,0.013958,0.0015689,6,6,0.013248,0.03125
+bugeon,session,all,h30,hand_learned,hand,adding learned to hand,0.52585,0.52495,0.00089073,0.00023614,5,6,0.0010301,0.0625
+bugeon,session,all,h30,hand_learned,learned,adding hand to learned,0.52585,0.52332,0.0025204,0.0021431,5,6,0.0027287,0.3125
+bugeon,session,all,full,hand,none,gain over no feature,0.5314,0.50773,0.023666,0.0026442,6,6,0.022914,0.03125
+bugeon,session,all,full,learned,none,gain over no feature,0.52487,0.50773,0.017135,0.0015494,6,6,0.016598,0.03125
+bugeon,session,all,full,learned_other,none,gain over no feature,0.50933,0.50773,0.0015958,0.00034299,6,6,0.001979,0.03125
+bugeon,session,all,full,hand_learned,none,gain over no feature,0.53214,0.50773,0.024403,0.0025972,6,6,0.02383,0.03125
+bugeon,session,all,full,learned,hand,learned vs hand,0.52487,0.5314,-0.0065308,0.0011233,0,6,-0.0063162,0.03125
+bugeon,session,all,full,learned,learned_other,learned vs control,0.52487,0.50933,0.015539,0.0012634,6,6,0.014778,0.03125
+bugeon,session,all,full,hand_learned,hand,adding learned to hand,0.53214,0.5314,0.0007371,8.531e-05,6,6,0.00076252,0.03125
+bugeon,session,all,full,hand_learned,learned,adding hand to learned,0.53214,0.52487,0.0072679,0.0010782,6,6,0.0072323,0.03125
+bugeon,session,all,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.50773,0.50776,-2.5715e-05,0.00030354,3,6,-0.00012484,0.84375
+bugeon,session,all,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.5314,0.53096,0.00044423,0.00033351,4,6,0.00034849,0.3125
+bugeon,session,type EC,full,hand,none,gain over no feature,0.53054,0.50694,0.023604,0.0025747,6,6,0.022574,0.03125
+bugeon,session,type EC,full,learned,none,gain over no feature,0.52419,0.50694,0.017249,0.0015268,6,6,0.016997,0.03125
+bugeon,session,type EC,full,learned_other,none,gain over no feature,0.50859,0.50694,0.0016524,0.00036684,6,6,0.0021014,0.03125
+bugeon,session,type EC,full,hand_learned,none,gain over no feature,0.53126,0.50694,0.024326,0.0025302,6,6,0.023542,0.03125
+bugeon,session,type EC,full,learned,hand,learned vs hand,0.52419,0.53054,-0.006355,0.0011174,0,6,-0.0060517,0.03125
+bugeon,session,type EC,full,learned,learned_other,learned vs control,0.52419,0.50859,0.015596,0.0014272,6,6,0.01563,0.03125
+bugeon,session,type EC,full,hand_learned,hand,adding learned to hand,0.53126,0.53054,0.00072209,0.00010037,6,6,0.00072675,0.03125
+bugeon,session,type EC,full,hand_learned,learned,adding hand to learned,0.53126,0.52419,0.0070771,0.0010673,6,6,0.0069743,0.03125
+bugeon,session,type EC,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.50694,0.50749,-0.00055134,0.00045694,2,6,-0.00054044,0.3125
+bugeon,session,type EC,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.53054,0.53001,0.00053423,0.00040458,4,6,0.00043465,0.4375
+bugeon,session,type Lamp5,full,hand,none,gain over no feature,0.51872,0.49659,0.022127,0.0041815,6,6,0.026618,0.03125
+bugeon,session,type Lamp5,full,learned,none,gain over no feature,0.513,0.49659,0.016404,0.0032803,6,6,0.017985,0.03125
+bugeon,session,type Lamp5,full,learned_other,none,gain over no feature,0.4978,0.49659,0.0012124,0.00015087,6,6,0.0012375,0.03125
+bugeon,session,type Lamp5,full,hand_learned,none,gain over no feature,0.51978,0.49659,0.023192,0.0042969,6,6,0.02766,0.03125
+bugeon,session,type Lamp5,full,learned,hand,learned vs hand,0.513,0.51872,-0.0057228,0.0012814,0,6,-0.0060902,0.03125
+bugeon,session,type Lamp5,full,learned,learned_other,learned vs control,0.513,0.4978,0.015192,0.0031622,6,6,0.016743,0.03125
+bugeon,session,type Lamp5,full,hand_learned,hand,adding learned to hand,0.51978,0.51872,0.0010649,0.00012713,6,6,0.0010421,0.03125
+bugeon,session,type Lamp5,full,hand_learned,learned,adding hand to learned,0.51978,0.513,0.0067877,0.0013482,6,6,0.0073271,0.03125
+bugeon,session,type Lamp5,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.49659,0.4955,0.0010958,0.00029749,6,6,0.0012869,0.03125
+bugeon,session,type Lamp5,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.51872,0.51906,-0.00034392,0.00042302,2,6,-0.00031518,0.5625
+bugeon,session,type Pvalb,full,hand,none,gain over no feature,0.56484,0.54196,0.022873,0.0050868,5,5,0.030067,0.0625
+bugeon,session,type Pvalb,full,learned,none,gain over no feature,0.5581,0.54196,0.01614,0.0033701,5,5,0.019116,0.0625
+bugeon,session,type Pvalb,full,learned_other,none,gain over no feature,0.54383,0.54196,0.0018628,0.00074142,4,5,0.0023734,0.125
+bugeon,session,type Pvalb,full,hand_learned,none,gain over no feature,0.56526,0.54196,0.023292,0.0053261,5,5,0.030592,0.0625
+bugeon,session,type Pvalb,full,learned,hand,learned vs hand,0.5581,0.56484,-0.006733,0.0018647,0,5,-0.0085655,0.0625
+bugeon,session,type Pvalb,full,learned,learned_other,learned vs control,0.5581,0.54383,0.014277,0.0026378,5,5,0.016743,0.0625
+bugeon,session,type Pvalb,full,hand_learned,hand,adding learned to hand,0.56526,0.56484,0.0004192,0.00026739,4,5,0.00052496,0.1875
+bugeon,session,type Pvalb,full,hand_learned,learned,adding hand to learned,0.56526,0.5581,0.0071522,0.0020732,5,5,0.0094311,0.0625
+bugeon,session,type Pvalb,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.54196,0.5421,-0.00013688,0.00048446,3,5,0.00019632,1
+bugeon,session,type Pvalb,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.56484,0.56463,0.00020914,0.00020008,3,5,0.00041207,0.3125
+bugeon,session,type Sncg,full,hand,none,gain over no feature,0.49631,0.4686,0.027713,0.00595,5,5,0.034891,0.0625
+bugeon,session,type Sncg,full,learned,none,gain over no feature,0.48978,0.4686,0.021187,0.0029061,5,5,0.023021,0.0625
+bugeon,session,type Sncg,full,learned_other,none,gain over no feature,0.46924,0.4686,0.00064604,0.000244,4,5,0.00093488,0.125
+bugeon,session,type Sncg,full,hand_learned,none,gain over no feature,0.49718,0.4686,0.028582,0.0054823,5,5,0.035574,0.0625
+bugeon,session,type Sncg,full,learned,hand,learned vs hand,0.48978,0.49631,-0.0065257,0.0032032,1,5,-0.0089644,0.1875
+bugeon,session,type Sncg,full,learned,learned_other,learned vs control,0.48978,0.46924,0.020541,0.0030489,5,5,0.022694,0.0625
+bugeon,session,type Sncg,full,hand_learned,hand,adding learned to hand,0.49718,0.49631,0.00086862,0.00053083,4,5,0.00068327,0.3125
+bugeon,session,type Sncg,full,hand_learned,learned,adding hand to learned,0.49718,0.48978,0.0073943,0.0028119,4,5,0.0082042,0.125
+bugeon,session,type Sncg,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.4686,0.46719,0.0014028,0.0011141,3,5,0.0024088,0.3125
+bugeon,session,type Sncg,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.49631,0.49609,0.00022481,0.00049262,3,5,0.00023722,0.8125
+bugeon,session,type Sst,full,hand,none,gain over no feature,0.55815,0.53487,0.023277,0.0044742,5,5,0.018748,0.0625
+bugeon,session,type Sst,full,learned,none,gain over no feature,0.5524,0.53487,0.01753,0.0038374,5,5,0.012821,0.0625
+bugeon,session,type Sst,full,learned_other,none,gain over no feature,0.53639,0.53487,0.0015181,0.00053607,4,5,0.0021277,0.125
+bugeon,session,type Sst,full,hand_learned,none,gain over no feature,0.55931,0.53487,0.024433,0.0042998,5,5,0.020998,0.0625
+bugeon,session,type Sst,full,learned,hand,learned vs hand,0.5524,0.55815,-0.0057471,0.00081068,0,5,-0.0065999,0.0625
+bugeon,session,type Sst,full,learned,learned_other,learned vs control,0.5524,0.53639,0.016012,0.0035256,5,5,0.012481,0.0625
+bugeon,session,type Sst,full,hand_learned,hand,adding learned to hand,0.55931,0.55815,0.0011554,0.00057826,5,5,0.0011071,0.0625
+bugeon,session,type Sst,full,hand_learned,learned,adding hand to learned,0.55931,0.5524,0.0069026,0.00098183,5,5,0.007707,0.0625
+bugeon,session,type Sst,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.53487,0.53409,0.00078617,0.00075392,3,5,0.0003462,0.4375
+bugeon,session,type Sst,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.55815,0.55655,0.0015991,0.0013836,4,5,0.00077265,0.3125
+bugeon,session,type Vip,full,hand,none,gain over no feature,0.52779,0.50523,0.022562,0.0043705,6,6,0.024653,0.03125
+bugeon,session,type Vip,full,learned,none,gain over no feature,0.521,0.50523,0.015773,0.0028602,6,6,0.017281,0.03125
+bugeon,session,type Vip,full,learned_other,none,gain over no feature,0.5066,0.50523,0.0013755,0.00025936,6,6,0.0017016,0.03125
+bugeon,session,type Vip,full,hand_learned,none,gain over no feature,0.52815,0.50523,0.022919,0.0043817,6,6,0.024747,0.03125
+bugeon,session,type Vip,full,learned,hand,learned vs hand,0.521,0.52779,-0.0067889,0.0015395,0,6,-0.0073209,0.03125
+bugeon,session,type Vip,full,learned,learned_other,learned vs control,0.521,0.5066,0.014398,0.0026177,6,6,0.015579,0.03125
+bugeon,session,type Vip,full,hand_learned,hand,adding learned to hand,0.52815,0.52779,0.00035734,0.00022124,5,6,0.00045783,0.21875
+bugeon,session,type Vip,full,hand_learned,learned,adding hand to learned,0.52815,0.521,0.0071462,0.0015934,6,6,0.0072319,0.03125
+bugeon,session,type Vip,full,none,m1_s17,neuron-batched vs row-uniform sampling,0.50523,0.5038,0.0014233,0.00052806,5,6,0.001443,0.0625
+bugeon,session,type Vip,full,hand,cont_s17,neuron-batched vs row-uniform sampling,0.52779,0.52762,0.00017151,0.00013483,4,6,0.0001898,0.21875

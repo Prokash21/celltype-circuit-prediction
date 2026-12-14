@@ -65,3 +65,28 @@ Fold-0 test, a first look (mouse SB025, 6 sessions; mean score over sessions):
 
   The learned summary needs far less history. The hand summary is worse than none at 3 min.
 - Full analysis over all folds follows in tasks 2–4.
+
+## Task 2: all Bugeon folds (interim)
+
+48 more fits in total: 4 folds × 5 variants × 3 seeds = 60. Wall time for folds 1–3 was 5,066 s with 4 workers. Mean time per fit: none 147 s, hand 256 s, learned 672 s, control 538 s, hand + learned 608 s.
+
+Validation, best val minus none (mean of 3 seeds):
+
+| Fold | hand | learned | control | hand + learned |
+|---|---|---|---|---|
+| 0 | −0.021 | −0.013 | −0.001 | −0.022 |
+| 1 | −0.023 | −0.016 | −0.002 | −0.023 |
+| 2 | −0.024 | −0.018 | −0.002 | −0.026 |
+| 3 | −0.029 | −0.021 | −0.003 | −0.031 |
+
+Test with full history (17 sessions; 4 mice):
+
+| Comparison | Gain | Sessions up | p | Mice up |
+|---|---|---|---|---|
+| hand − none | +0.016 | 17/17 | 2e-5 | 4/4 |
+| learned − none | +0.013 | 17/17 | 2e-5 | 4/4 |
+| control − none | +0.001 | 12/17 | 0.004 | 3/4 |
+| learned − hand | −0.003 | 1/17 | 5e-5 | 0/4 |
+| hand + learned − hand | +0.001 | — | — | 4/4 |
+
+With short history, learned beats hand: at 3 min, +0.068 (17/17); at 10 min, +0.019 (16/17). At 30 min they are about equal (+0.003, 11/17, p 0.08). The final verdict is in Task 4.

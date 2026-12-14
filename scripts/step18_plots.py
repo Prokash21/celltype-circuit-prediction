@@ -23,8 +23,8 @@ COL = {"hand": "#257de0", "learned": "#f47230", "learned_other": "#00b894", "han
        "none": INK2}                     # categorical slots 1-4 in fixed order (validated)
 LAB = {"hand": "hand", "learned": "learned", "learned_other": "learned,\nother neuron", "hand_learned": "hand +\nlearned",
        "none": "none"}
-PANELS = [("bugeon", "session", "all", "Bugeon (17 sessions)"), ("allen", "mouse", "all", "Allen (46 mice)"),
-          ("allen", "mouse", "Cux2", "Allen, Cux2 only (13 mice)")]
+PANELS = [("bugeon", "session", "all", "Bugeon"), ("allen", "mouse", "all", "Allen, all lines"),
+          ("allen", "mouse", "Cux2", "Allen, Cux2 only")]
 COMP = [("hand", "none"), ("learned", "none"), ("learned_other", "none"), ("hand_learned", "none"),
         ("learned", "hand"), ("learned", "learned_other"), ("hand_learned", "hand")]
 SHORT = {"none": "none", "hand": "hand", "learned": "learned", "learned_other": "control", "hand_learned": "hand+learned"}
@@ -69,7 +69,7 @@ def gains_plot(U, G):
         ax.set_xticks(range(len(COMP)))
         ax.set_xticklabels([f"{SHORT[a]}\n− {SHORT[b]}" for a, b in COMP], fontsize=7)
         ax.set_ylabel("score difference (held-out unit)")
-        ax.set_title(title, color=INK, pad=22)
+        ax.set_title(f"{title} ({len(u)} {unit}s)", color=INK, pad=22)
     fig.suptitle("Step 18: learned vs hand-made neuron features (dots = units; marker = mean ± sem; "
                  "units up / Wilcoxon p; left of dotted line: gain over no feature)", fontsize=9, color=INK)
     fig.tight_layout()
@@ -85,7 +85,7 @@ def history_plot(H):
             ax.set_visible(False)
             continue
         ax.axhline(0, color=GRID, lw=1, zorder=0)
-        full_x = 0
+        full_x, ends = 0, []
         for v in ["hand", "learned", "learned_other", "hand_learned"]:
             d = h[h.variant == v].copy()
             if not len(d):
@@ -95,15 +95,23 @@ def history_plot(H):
             full_x = max(full_x, full_min)
             d = d.sort_values("x")
             ax.errorbar(d.x, d.gain_mean, yerr=d.gain_sem, color=COL[v], lw=2, marker="o", ms=4, capsize=2)
-            ax.annotate(LAB[v].replace("\n", " "), (d.x.iloc[-1], d.gain_mean.iloc[-1]), xytext=(6, 0),
-                        textcoords="offset points", va="center", fontsize=7, color=INK)
+            ends.append([d.gain_mean.iloc[-1], LAB[v].replace("\n", " "), d.x.iloc[-1]])
+        # end labels, pushed apart so they do not overlap
+        ends.sort()
+        lo, hi = ax.get_ylim()
+        gap = 0.06 * (hi - lo)
+        for i in range(1, len(ends)):
+            ends[i][0] = max(ends[i][0], ends[i - 1][0] + gap)
+        for y, lab, x in ends:
+            ax.annotate(lab, (x, y), xytext=(6, 0), textcoords="offset points", va="center", fontsize=7, color=INK)
         ax.set_xscale("log")
+        ax.minorticks_off()
         ax.set_xticks([3, 10, 30, full_x])
         ax.set_xticklabels(["3", "10", "30", f"full\n(~{full_x:.0f})"])
         ax.set_xlim(2.5, full_x * 2.2)
         ax.set_xlabel("history of the held-out neuron (min of its train part)")
         ax.set_ylabel("gain over no feature (mean ± sem)")
-        ax.set_title(title, color=INK)
+        ax.set_title(f"{title} ({int(h.n_units.max())} {unit}s)", color=INK)
     fig.suptitle("Step 18: how much history the features need (same fitted models, history cut at test time)",
                  fontsize=9, color=INK)
     fig.tight_layout()

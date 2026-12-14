@@ -1,0 +1,19 @@
+dataset,model,compared_with,same,detail,max_abs_unit_score_diff,max_rel_neuron_sse_diff,mean_score_new,mean_score_ref,n_neurons
+bugeon,chosen k (k-means),step 13,True,"{0: 16, 1: 16, 2: 16, 3: 16}",,,,,
+bugeon,b,step 11/12 b (via step 13),True,,1.24313e-08,4.86846e-07,0.495967,0.495967,8199
+bugeon,k1,step 13 k1,True,,3.50645e-09,4.89782e-07,0.49731,0.49731,8199
+bugeon,d,step 11/12 d (via step 13),True,,9.53719e-09,4.87661e-07,0.497365,0.497365,8199
+bugeon,sel,step 13 sel,True,,5.70238e-09,4.90854e-07,0.509252,0.509252,8199
+bugeon,selsh,step 13 selshuf,True,,3.59248e-09,4.88762e-07,0.497179,0.497179,8199
+bugeon,kmbal,step 13 kmbal at chosen k,True,,3.32518e-09,5.01869e-07,0.508445,0.508445,8199
+bugeon,e_bal,step 11/12 e,True,,7.19981e-09,4.82485e-07,0.495845,0.495845,8199
+bugeon,copy,step 13 copy-last,True,,3.12241e-08,4.98044e-07,0,2.05996e-09,8199
+allen,chosen k (k-means),step 13,True,"{0: 16, 1: 16, 2: 16, 3: 16, 4: 16}",,,,,
+allen,b,step 11/12 b (via step 13),True,,1.019e-07,4.91757e-07,0.29967,0.29967,3296
+allen,k1,step 13 k1,True,,8.71119e-08,4.75222e-07,0.278363,0.278363,3296
+allen,d,step 11/12 d (via step 13),True,,1.36468e-07,4.69595e-07,0.324919,0.324919,3296
+allen,sel,step 13 sel,True,,1.84447e-07,4.81651e-07,0.347011,0.347011,3296
+allen,selsh,step 13 selshuf,True,,1.04137e-07,4.7369e-07,0.277526,0.277526,3296
+allen,kmbal,step 13 kmbal at chosen k,True,,8.10275e-08,4.77915e-07,0.34741,0.34741,3296
+allen,e_bal,step 11/12 e,True,,6.15153e-08,4.91928e-07,0.293786,0.293786,3296
+allen,copy,step 13 copy-last,True,,1.24696e-07,4.90472e-07,0,-3.87101e-09,3296

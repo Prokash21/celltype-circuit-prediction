@@ -1,0 +1,141 @@
+dataset,unit,type,family,comparison,n_neurons,old_gain,old_up,old_p,new_gain,new_up,new_p,change_gain,change_up,change_p
+bugeon,session,EC,ridge,true label vs none,6684,0.0020172,8/17,0.48738,-0.00026119,7/17,0.54767,-0.0022784,9/17,0.2435
+bugeon,session,EC,ridge,shuffled label vs none,6684,-0.00011458,1/17,0.00021362,-3.9725e-05,3/17,0.0025787,7.4857e-05,10/17,0.050537
+bugeon,session,EC,ridge,true label vs shuffled label,6684,0.0021318,8/17,0.40376,-0.00022147,7/17,0.64413,-0.0023533,9/17,0.2435
+bugeon,session,EC,ridge,activity clusters vs none,6684,0.014694,17/17,1.5259e-05,0.012416,17/17,1.5259e-05,-0.0022784,9/17,0.2435
+bugeon,session,EC,ridge,shuffled clusters vs none,6684,0.0021417,8/17,0.2435,-0.00013675,0/17,1.5259e-05,-0.0022784,9/17,0.2435
+bugeon,session,EC,ridge,activity clusters vs shuffled clusters,6684,0.012553,17/17,1.5259e-05,0.012553,17/17,1.5259e-05,0,0/17,
+bugeon,session,EC,ridge,activity clusters vs true label,6684,0.012677,17/17,1.5259e-05,0.012677,17/17,1.5259e-05,0,0/17,
+bugeon,session,EC,MLP,true label vs none,6684,0.0018538,16/17,7.6294e-05,0.00029052,8/17,0.96323,-0.0015633,3/17,0.00065613
+bugeon,session,EC,MLP,shuffled label vs none,6684,-9.176e-06,10/17,0.85364,-0.00024877,6/17,0.37782,-0.00023959,5/17,0.45857
+bugeon,session,EC,MLP,true label vs shuffled label,6684,0.0018629,15/17,0.00038147,0.00053929,14/17,0.0038452,-0.0013237,2/17,0.0013428
+bugeon,session,EC,MLP,activity features vs none,6684,0.017825,17/17,1.5259e-05,0.016624,17/17,1.5259e-05,-0.0012012,5/17,0.0038452
+bugeon,session,EC,MLP,shuffled features vs none,6684,-0.0004492,6/17,0.044769,-0.00010291,8/17,0.81758,0.0003463,11/17,0.45857
+bugeon,session,EC,MLP,activity features vs shuffled features,6684,0.018274,17/17,1.5259e-05,0.016727,17/17,1.5259e-05,-0.0015475,5/17,0.0025787
+bugeon,session,EC,MLP,activity features vs true label,6684,0.015971,17/17,1.5259e-05,0.016333,17/17,1.5259e-05,0.00036201,13/17,0.030518
+bugeon,session,Lamp5,ridge,true label vs none,543,0.0023602,16/17,0.00021362,0.0042529,13/17,0.14543,0.0018927,13/17,0.40376
+bugeon,session,Lamp5,ridge,shuffled label vs none,543,-0.00027178,3/17,0.0020905,-5.6573e-05,7/17,0.28416,0.00021521,13/17,0.017426
+bugeon,session,Lamp5,ridge,true label vs shuffled label,543,0.002632,16/17,4.5776e-05,0.0043094,13/17,0.14543,0.0016775,13/17,0.40376
+bugeon,session,Lamp5,ridge,activity clusters vs none,543,0.0091205,17/17,1.5259e-05,0.011013,17/17,1.5259e-05,0.0018927,13/17,0.40376
+bugeon,session,Lamp5,ridge,shuffled clusters vs none,543,-0.0020936,4/17,0.35287,-0.00020096,6/17,0.012863,0.0018927,13/17,0.40376
+bugeon,session,Lamp5,ridge,activity clusters vs shuffled clusters,543,0.011214,17/17,1.5259e-05,0.011214,17/17,1.5259e-05,0,0/17,
+bugeon,session,Lamp5,ridge,activity clusters vs true label,543,0.0067603,13/17,0.0013428,0.0067603,13/17,0.0013428,0,0/17,
+bugeon,session,Lamp5,MLP,true label vs none,543,0.0018113,15/17,0.00050354,0.0011241,12/17,0.056885,-0.00068721,7/17,0.19009
+bugeon,session,Lamp5,MLP,shuffled label vs none,543,0.00023144,14/17,0.071411,0.00026051,9/17,0.45857,2.9074e-05,6/17,0.85364
+bugeon,session,Lamp5,MLP,true label vs shuffled label,543,0.0015799,14/17,0.0025787,0.00086357,13/17,0.014999,-0.00071629,6/17,0.079681
+bugeon,session,Lamp5,MLP,activity features vs none,543,0.014067,17/17,1.5259e-05,0.013487,16/17,3.0518e-05,-0.00057997,6/17,0.14543
+bugeon,session,Lamp5,MLP,shuffled features vs none,543,-0.00069615,2/17,0.0016785,0.00013264,7/17,0.96323,0.00082879,12/17,0.012863
+bugeon,session,Lamp5,MLP,activity features vs shuffled features,543,0.014763,17/17,1.5259e-05,0.013354,17/17,1.5259e-05,-0.0014088,2/17,0.0010681
+bugeon,session,Lamp5,MLP,activity features vs true label,543,0.012256,17/17,1.5259e-05,0.012363,17/17,1.5259e-05,0.00010724,9/17,0.85364
+bugeon,session,Pvalb,ridge,true label vs none,436,0.0048358,11/16,0.021393,0.0090329,13/16,0.033539,0.0041971,13/16,0.11667
+bugeon,session,Pvalb,ridge,shuffled label vs none,436,-4.3559e-05,5/16,0.46375,-4.6183e-05,4/16,0.14386,-2.6239e-06,8/16,0.89993
+bugeon,session,Pvalb,ridge,true label vs shuffled label,436,0.0048794,11/16,0.021393,0.0090791,13/16,0.033539,0.0041997,13/16,0.10458
+bugeon,session,Pvalb,ridge,activity clusters vs none,436,0.0096001,16/16,3.0518e-05,0.013797,16/16,3.0518e-05,0.0041971,13/16,0.11667
+bugeon,session,Pvalb,ridge,shuffled clusters vs none,436,-0.0043072,3/16,0.11667,-0.00011015,4/16,0.024963,0.0041971,13/16,0.11667
+bugeon,session,Pvalb,ridge,activity clusters vs shuffled clusters,436,0.013907,16/16,3.0518e-05,0.013907,16/16,3.0518e-05,0,0/16,
+bugeon,session,Pvalb,ridge,activity clusters vs true label,436,0.0047643,11/16,0.11667,0.0047643,11/16,0.11667,0,0/16,
+bugeon,session,Pvalb,MLP,true label vs none,436,0.0030105,12/16,0.0041809,0.00216,13/16,0.013092,-0.00085052,7/16,0.4332
+bugeon,session,Pvalb,MLP,shuffled label vs none,436,-5.2855e-05,9/16,1,-0.00010297,6/16,0.46375,-5.0113e-05,4/16,0.46375
+bugeon,session,Pvalb,MLP,true label vs shuffled label,436,0.0030633,12/16,0.0041809,0.0022629,13/16,0.0041809,-0.0008004,6/16,0.093445
+bugeon,session,Pvalb,MLP,activity features vs none,436,0.012752,16/16,3.0518e-05,0.012047,16/16,3.0518e-05,-0.00070482,7/16,0.2312
+bugeon,session,Pvalb,MLP,shuffled features vs none,436,-0.00080878,3/16,0.0091858,-0.00013987,4/16,0.32251,0.00066891,13/16,0.0016785
+bugeon,session,Pvalb,MLP,activity features vs shuffled features,436,0.013561,16/16,3.0518e-05,0.012187,16/16,3.0518e-05,-0.0013737,5/16,0.013092
+bugeon,session,Pvalb,MLP,activity features vs true label,436,0.0097418,16/16,3.0518e-05,0.0098875,16/16,3.0518e-05,0.0001457,10/16,0.59659
+bugeon,session,Sncg,ridge,true label vs none,53,0.0057407,11/14,0.005249,0.0078961,10/14,0.049438,0.0021554,9/14,0.35754
+bugeon,session,Sncg,ridge,shuffled label vs none,53,-0.00045465,2/14,0.035278,2.1019e-06,7/14,1,0.00045675,11/14,0.0040283
+bugeon,session,Sncg,ridge,true label vs shuffled label,53,0.0061953,12/14,0.005249,0.007894,10/14,0.049438,0.0016986,9/14,0.35754
+bugeon,session,Sncg,ridge,activity clusters vs none,53,0.0091745,10/14,0.010742,0.01133,12/14,0.001709,0.0021554,9/14,0.35754
+bugeon,session,Sncg,ridge,shuffled clusters vs none,53,-0.0022225,5/14,0.35754,-6.7163e-05,7/14,0.85522,0.0021554,9/14,0.35754
+bugeon,session,Sncg,ridge,activity clusters vs shuffled clusters,53,0.011397,12/14,0.0023193,0.011397,12/14,0.0023193,0,0/14,
+bugeon,session,Sncg,ridge,activity clusters vs true label,53,0.0034338,7/14,0.50159,0.0034338,7/14,0.50159,0,0/14,
+bugeon,session,Sncg,MLP,true label vs none,53,0.003129,9/14,0.049438,0.0039182,12/14,0.0067139,0.0007892,8/14,0.50159
+bugeon,session,Sncg,MLP,shuffled label vs none,53,0.00034667,10/14,0.15308,-1.9529e-05,3/14,0.42627,-0.0003662,4/14,0.35754
+bugeon,session,Sncg,MLP,true label vs shuffled label,53,0.0027823,9/14,0.1189,0.0039377,12/14,0.013428,0.0011554,9/14,0.19373
+bugeon,session,Sncg,MLP,activity features vs none,53,0.01546,13/14,0.00085449,0.015439,13/14,0.00061035,-2.0469e-05,9/14,0.71484
+bugeon,session,Sncg,MLP,shuffled features vs none,53,-0.0012034,4/14,0.049438,-0.00020442,5/14,0.46313,0.00099898,10/14,0.24121
+bugeon,session,Sncg,MLP,activity features vs shuffled features,53,0.016663,13/14,0.00024414,0.015644,13/14,0.00036621,-0.0010194,5/14,0.29578
+bugeon,session,Sncg,MLP,activity features vs true label,53,0.012331,12/14,0.0085449,0.011521,12/14,0.005249,-0.00080967,5/14,0.46313
+bugeon,session,Sst,ridge,true label vs none,113,0.00023473,6/15,0.89038,0.001786,8/15,0.5614,0.0015513,11/15,0.33026
+bugeon,session,Sst,ridge,shuffled label vs none,113,-4.1654e-05,5/15,0.20776,-0.00012302,3/15,0.0053711,-8.1361e-05,8/15,0.89038
+bugeon,session,Sst,ridge,true label vs shuffled label,113,0.00027639,6/15,0.84692,0.0019091,8/15,0.45428,0.0016327,11/15,0.3028
+bugeon,session,Sst,ridge,activity clusters vs none,113,0.0016783,8/15,0.45428,0.0032297,9/15,0.18762,0.0015513,11/15,0.33026
+bugeon,session,Sst,ridge,shuffled clusters vs none,113,-0.0017259,4/15,0.33026,-0.0001746,5/15,0.083252,0.0015513,11/15,0.33026
+bugeon,session,Sst,ridge,activity clusters vs shuffled clusters,113,0.0034043,9/15,0.16882,0.0034043,9/15,0.16882,0,0/15,
+bugeon,session,Sst,ridge,activity clusters vs true label,113,0.0014436,10/15,0.16882,0.0014436,10/15,0.16882,0,0/15,
+bugeon,session,Sst,MLP,true label vs none,113,0.0015986,10/15,0.3028,0.00087003,7/15,0.48871,-0.0007286,7/15,0.3028
+bugeon,session,Sst,MLP,shuffled label vs none,113,-2.531e-05,8/15,0.93408,9.0587e-05,7/15,0.97797,0.0001159,7/15,0.84692
+bugeon,session,Sst,MLP,true label vs shuffled label,113,0.0016239,10/15,0.33026,0.00077944,8/15,0.45428,-0.00084449,5/15,0.12054
+bugeon,session,Sst,MLP,activity features vs none,113,0.01055,14/15,0.0042725,0.010732,13/15,0.0042725,0.00018175,9/15,0.67877
+bugeon,session,Sst,MLP,shuffled features vs none,113,-0.0008475,4/15,0.018066,0.00031885,8/15,1,0.0011663,12/15,0.0033569
+bugeon,session,Sst,MLP,activity features vs shuffled features,113,0.011398,14/15,0.0033569,0.010413,14/15,0.0033569,-0.0009846,5/15,0.27686
+bugeon,session,Sst,MLP,activity features vs true label,113,0.0089517,14/15,0.0026245,0.009862,13/15,0.0053711,0.00091034,9/15,0.18762
+bugeon,session,Vip,ridge,true label vs none,370,-0.0019912,2/17,0.00083923,0.00032861,11/17,0.64413,0.0023198,11/17,0.28416
+bugeon,session,Vip,ridge,shuffled label vs none,370,-0.00021944,3/17,0.0020905,-3.7374e-05,7/17,0.35287,0.00018207,12/17,0.014999
+bugeon,session,Vip,ridge,true label vs shuffled label,370,-0.0017718,4/17,0.0066528,0.00036598,11/17,0.61122,0.0021378,11/17,0.28416
+bugeon,session,Vip,ridge,activity clusters vs none,370,0.011298,16/17,4.5776e-05,0.013618,16/17,3.0518e-05,0.0023198,11/17,0.28416
+bugeon,session,Vip,ridge,shuffled clusters vs none,370,-0.0026062,6/17,0.28416,-0.00028639,4/17,0.0079041,0.0023198,11/17,0.28416
+bugeon,session,Vip,ridge,activity clusters vs shuffled clusters,370,0.013905,16/17,3.0518e-05,0.013905,16/17,3.0518e-05,0,0/17,
+bugeon,session,Vip,ridge,activity clusters vs true label,370,0.01329,16/17,3.0518e-05,0.01329,16/17,3.0518e-05,0,0/17,
+bugeon,session,Vip,MLP,true label vs none,370,0.00040133,13/17,0.071411,-1.5039e-05,9/17,0.78191,-0.00041637,7/17,0.48738
+bugeon,session,Vip,MLP,shuffled label vs none,370,0.00015197,11/17,0.14543,0.0001211,6/17,0.78191,-3.0867e-05,5/17,0.51709
+bugeon,session,Vip,MLP,true label vs shuffled label,370,0.00024936,12/17,0.15938,-0.00013614,10/17,0.85364,-0.0003855,7/17,0.26332
+bugeon,session,Vip,MLP,activity features vs none,370,0.014047,16/17,3.0518e-05,0.01355,16/17,4.5776e-05,-0.00049679,8/17,0.57906
+bugeon,session,Vip,MLP,shuffled features vs none,370,-0.00016991,8/17,0.57906,-4.9942e-05,7/17,0.7119,0.00011997,9/17,0.64413
+bugeon,session,Vip,MLP,activity features vs shuffled features,370,0.014217,16/17,3.0518e-05,0.0136,16/17,4.5776e-05,-0.00061675,7/17,0.20689
+bugeon,session,Vip,MLP,activity features vs true label,370,0.013645,16/17,3.0518e-05,0.013565,16/17,4.5776e-05,-8.0417e-05,7/17,0.81758
+allen,mouse,Cux2,ridge,true label vs none,2905,0.01403,12/13,0.01709,7.6985e-05,8/13,0.27344,-0.013953,1/13,0.00073242
+allen,mouse,Cux2,ridge,shuffled label vs none,2905,-0.0059867,2/13,0.0012207,-0.0042523,2/13,0.003418,0.0017345,10/13,0.16772
+allen,mouse,Cux2,ridge,true label vs shuffled label,2905,0.020017,12/13,0.0024414,0.0043292,12/13,0.013428,-0.015687,1/13,0.001709
+allen,mouse,Cux2,ridge,activity clusters vs none,2905,0.040833,13/13,0.00024414,0.02688,13/13,0.00024414,-0.013953,1/13,0.00073242
+allen,mouse,Cux2,ridge,shuffled clusters vs none,2905,0.013247,12/13,0.0024414,-0.00070636,1/13,0.0012207,-0.013953,1/13,0.00073242
+allen,mouse,Cux2,ridge,activity clusters vs shuffled clusters,2905,0.027587,13/13,0.00024414,0.027587,13/13,0.00024414,0,0/13,
+allen,mouse,Cux2,ridge,activity clusters vs true label,2905,0.026803,13/13,0.00024414,0.026803,13/13,0.00024414,0,0/13,
+allen,mouse,Cux2,MLP,true label vs none,2905,0.013075,13/13,0.00024414,0.0020643,11/13,0.013428,-0.011011,0/13,0.00024414
+allen,mouse,Cux2,MLP,shuffled label vs none,2905,-0.00018825,4/13,0.54175,-0.00070227,4/13,0.21631,-0.00051401,3/13,0.30542
+allen,mouse,Cux2,MLP,true label vs shuffled label,2905,0.013263,13/13,0.00024414,0.0027666,11/13,0.003418,-0.010497,0/13,0.00024414
+allen,mouse,Cux2,MLP,activity features vs none,2905,0.029238,13/13,0.00024414,0.022532,13/13,0.00024414,-0.006706,1/13,0.0061035
+allen,mouse,Cux2,MLP,shuffled features vs none,2905,0.0016602,11/13,0.0080566,0.00089426,7/13,0.45483,-0.00076599,4/13,0.45483
+allen,mouse,Cux2,MLP,activity features vs shuffled features,2905,0.027578,13/13,0.00024414,0.021638,13/13,0.00024414,-0.00594,2/13,0.01709
+allen,mouse,Cux2,MLP,activity features vs true label,2905,0.016163,13/13,0.00024414,0.020468,13/13,0.00024414,0.0043046,12/13,0.0012207
+allen,mouse,Sst,ridge,true label vs none,122,0.0169,9/12,0.052246,0.038623,11/12,0.003418,0.021723,11/12,0.0024414
+allen,mouse,Sst,ridge,shuffled label vs none,122,-0.0058186,3/12,0.026855,0.00075966,7/12,0.46973,0.0065782,9/12,0.026855
+allen,mouse,Sst,ridge,true label vs shuffled label,122,0.022718,8/12,0.04248,0.037863,11/12,0.003418,0.015145,9/12,0.012207
+allen,mouse,Sst,ridge,activity clusters vs none,122,0.029109,10/12,0.0068359,0.050833,12/12,0.00048828,0.021723,11/12,0.0024414
+allen,mouse,Sst,ridge,shuffled clusters vs none,122,-0.022445,1/12,0.0024414,-0.00072182,3/12,0.026855,0.021723,11/12,0.0024414
+allen,mouse,Sst,ridge,activity clusters vs shuffled clusters,122,0.051555,12/12,0.00048828,0.051555,12/12,0.00048828,0,0/12,
+allen,mouse,Sst,ridge,activity clusters vs true label,122,0.01221,8/12,0.26611,0.01221,8/12,0.26611,0,0/12,
+allen,mouse,Sst,MLP,true label vs none,122,0.00044589,9/12,0.56934,0.014914,12/12,0.00048828,0.014468,8/12,0.063965
+allen,mouse,Sst,MLP,shuffled label vs none,122,-2.459e-05,6/12,0.96973,0.00027712,7/12,0.7334,0.00030171,6/12,1
+allen,mouse,Sst,MLP,true label vs shuffled label,122,0.00047048,9/12,0.56934,0.014637,11/12,0.0024414,0.014166,8/12,0.092285
+allen,mouse,Sst,MLP,activity features vs none,122,0.022329,10/12,0.04248,0.028409,11/12,0.03418,0.0060794,4/12,0.96973
+allen,mouse,Sst,MLP,shuffled features vs none,122,-0.0016036,4/12,0.10986,-0.0014775,6/12,0.96973,0.00012605,8/12,0.56934
+allen,mouse,Sst,MLP,activity features vs shuffled features,122,0.023933,10/12,0.04248,0.029886,11/12,0.026855,0.0059533,5/12,0.8501
+allen,mouse,Sst,MLP,activity features vs true label,122,0.021884,10/12,0.092285,0.013495,11/12,0.03418,-0.0083886,4/12,0.17627
+allen,mouse,Vip,ridge,true label vs none,153,0.02282,10/12,0.0068359,0.036657,10/12,0.0092773,0.013837,8/12,0.2334
+allen,mouse,Vip,ridge,shuffled label vs none,153,-0.0057208,1/12,0.0048828,-0.00084818,6/12,0.67725,0.0048726,9/12,0.052246
+allen,mouse,Vip,ridge,true label vs shuffled label,153,0.028541,10/12,0.0024414,0.037505,10/12,0.0092773,0.0089644,8/12,0.38037
+allen,mouse,Vip,ridge,activity clusters vs none,153,0.038746,11/12,0.00097656,0.052583,11/12,0.0014648,0.013837,8/12,0.2334
+allen,mouse,Vip,ridge,shuffled clusters vs none,153,-0.014898,4/12,0.10986,-0.0010614,2/12,0.04248,0.013837,8/12,0.2334
+allen,mouse,Vip,ridge,activity clusters vs shuffled clusters,153,0.053644,11/12,0.0014648,0.053644,11/12,0.0014648,0,0/12,
+allen,mouse,Vip,ridge,activity clusters vs true label,153,0.015926,9/12,0.063965,0.015926,9/12,0.063965,0,0/12,
+allen,mouse,Vip,MLP,true label vs none,153,0.023353,12/12,0.00048828,0.052519,12/12,0.00048828,0.029165,11/12,0.0014648
+allen,mouse,Vip,MLP,shuffled label vs none,153,0.0017624,6/12,0.8501,0.0077879,8/12,0.20361,0.0060255,8/12,0.17627
+allen,mouse,Vip,MLP,true label vs shuffled label,153,0.021591,12/12,0.00048828,0.044731,12/12,0.00048828,0.02314,11/12,0.0024414
+allen,mouse,Vip,MLP,activity features vs none,153,0.043217,12/12,0.00048828,0.082143,12/12,0.00048828,0.038926,12/12,0.00048828
+allen,mouse,Vip,MLP,shuffled features vs none,153,-0.00044187,5/12,0.90967,8.322e-05,6/12,1,0.00052509,4/12,0.42383
+allen,mouse,Vip,MLP,activity features vs shuffled features,153,0.043659,12/12,0.00048828,0.08206,12/12,0.00048828,0.038401,11/12,0.00097656
+allen,mouse,Vip,MLP,activity features vs true label,153,0.019864,12/12,0.00048828,0.029625,12/12,0.00048828,0.0097608,10/12,0.0092773
+allen,mouse,Pvalb,ridge,true label vs none,116,0.055825,9/9,0.0039062,0.13747,9/9,0.0039062,0.081644,9/9,0.0039062
+allen,mouse,Pvalb,ridge,shuffled label vs none,116,-0.0060403,1/9,0.027344,0.0012085,5/9,1,0.0072487,6/9,0.73438
+allen,mouse,Pvalb,ridge,true label vs shuffled label,116,0.061866,9/9,0.0039062,0.13626,9/9,0.0039062,0.074396,8/9,0.0078125
+allen,mouse,Pvalb,ridge,activity clusters vs none,116,0.092511,9/9,0.0039062,0.17415,9/9,0.0039062,0.081644,9/9,0.0039062
+allen,mouse,Pvalb,ridge,shuffled clusters vs none,116,-0.082526,0/9,0.0039062,-0.00088126,3/9,0.42578,0.081644,9/9,0.0039062
+allen,mouse,Pvalb,ridge,activity clusters vs shuffled clusters,116,0.17504,9/9,0.0039062,0.17504,9/9,0.0039062,0,0/9,
+allen,mouse,Pvalb,ridge,activity clusters vs true label,116,0.036685,9/9,0.0039062,0.036685,9/9,0.0039062,0,0/9,
+allen,mouse,Pvalb,MLP,true label vs none,116,0.071782,9/9,0.0039062,0.16798,9/9,0.0039062,0.096195,9/9,0.0039062
+allen,mouse,Pvalb,MLP,shuffled label vs none,116,0.0092826,4/9,0.65234,0.022932,7/9,0.20312,0.01365,6/9,0.30078
+allen,mouse,Pvalb,MLP,true label vs shuffled label,116,0.0625,9/9,0.0039062,0.14504,9/9,0.0039062,0.082545,9/9,0.0039062
+allen,mouse,Pvalb,MLP,activity features vs none,116,0.093325,9/9,0.0039062,0.20079,9/9,0.0039062,0.10746,9/9,0.0039062
+allen,mouse,Pvalb,MLP,shuffled features vs none,116,-0.025521,2/9,0.25,-0.0076972,3/9,0.57031,0.017824,6/9,0.42578
+allen,mouse,Pvalb,MLP,activity features vs shuffled features,116,0.11885,9/9,0.0039062,0.20849,9/9,0.0039062,0.08964,8/9,0.027344
+allen,mouse,Pvalb,MLP,activity features vs true label,116,0.021542,7/9,0.019531,0.032811,9/9,0.0039062,0.011269,3/9,0.65234

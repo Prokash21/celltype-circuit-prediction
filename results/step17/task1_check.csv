@@ -1,0 +1,11 @@
+dataset,model,fold,compared_with,alpha,max_abs_unit_score_diff,max_rel_neuron_sse_diff,mean_score_new,mean_score_ref,n_neurons,detail,same
+bugeon,ridge b (balanced none),0,step 13 sse_r_none,1e+06,1.24093e-08,4.86947e-07,0.494311,0.494311,2097,,True
+bugeon,copy-last,0,step 13 sse_copy,,3.12073e-08,4.97812e-07,0,3.95013e-09,2097,,True
+bugeon,"MLP m1 (balanced none), 3 seeds",0,step 11/12 m1 (stored in step 13),,4.52008e-09,4.15828e-07,0.506922,0.506922,2097,,True
+bugeon,"MLP m1 (balanced none), 3 seeds",0,step 13 fold-0 rerun,,4.52008e-09,4.15828e-07,0.506922,0.506922,2097,,True
+bugeon,MLP m1 epochs / best val,0,step 13 mlp_fits.csv,,3.36905e-06,,,,,"epochs [22, 24, 28] vs [22, 24, 28]",True
+allen,ridge b (balanced none),0,step 13 sse_r_none,0.1,5.34747e-08,4.70301e-07,0.306109,0.306109,847,,True
+allen,copy-last,0,step 13 sse_copy,,1.24601e-07,4.58204e-07,0,-3.32563e-09,847,,True
+allen,"MLP m1 (balanced none), 3 seeds",0,step 11/12 m1 (stored in step 13),,6.15313e-08,4.92275e-07,0.417564,0.417564,847,,True
+allen,"MLP m1 (balanced none), 3 seeds",0,step 13 fold-0 rerun,,4.90966e-08,4.92275e-07,0.417564,0.417564,847,,True
+allen,MLP m1 epochs / best val,0,step 13 mlp_fits.csv,,4.34502e-06,,,,,"epochs [30, 40, 14] vs [30, 40, 14]",True
